@@ -1,0 +1,87 @@
+---
+import { AnimatedReveal } from '@/components/AnimatedReveal.tsx';
+import { CheckCircle2, Phone, ShieldCheck, RefreshCw } from 'lucide-react';
+---
+
+<section class="section" id="solutions">
+  <div class="container">
+    <div class="text-center mb-16 md:mb-20 max-w-3xl mx-auto">
+      <span class="badge badge--brand mb-4 inline-block">Our solutions</span>
+      <h2 class="text-3xl md:text-4.5xl font-semibold tracking-tight leading-tight text-navy-deep mb-4">
+        AI built for service businesses.
+      </h2>
+      <p class="text-lg text-[#6B7280] leading-relaxed">
+        Uzera Intelligence offers two practical AI solutions, designed around the way HVAC contractors actually work.
+      </p>
+    </div>
+
+    <div class="grid md:grid-cols-2 gap-12 mb-20 md:mb-24">
+      <AnimatedReveal delay={0} once>
+        <div class="card h-full">
+          <div class="flex items-center gap-3 mb-6">
+            <Phone className="w-6 h-6 text-[#3978F6]" />
+            <span class="text-xl font-semibold text-navy-deep">AI Receptionist</span>
+          </div>
+          <h3 class="text-xl font-semibold text-navy-deep mb-3">Answer every call, day and night</h3>
+          <p class="text-[#6B7280] leading-relaxed mb-6">
+            An AI-powered receptionist answers incoming calls, collects customer information, identifies service requirements and notifies your team — so no enquiry is missed.
+          </p>
+          <ul class="space-y-3 text-sm text-[#6B7280] leading-relaxed">
+            <li class="flex items-start gap-3">
+              <CheckCircle2 className="w-4 h-4 text-[#10B981] mt-0.5 shrink-0" />
+              <span>24/7 call answering, including after hours</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <CheckCircle2 className="w-4 h-4 text-[#10B981] mt-0.5 shrink-0" />
+              <span>Customer name, address and contact details captured</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <CheckCircle2 className="w-4 h-4 text-[#10B981] mt-0.5 shrink-0" />
+              <span>HVAC problem type identified from the conversation</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <CheckCircle2 className="w-4 h-4 text-[#10B981] mt-0.5 shrink-0" />
+              <span>Emergency calls flagged for urgent follow-up</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <CheckCircle2 className="w-4 h-4 text-[#10B981] mt-0.5 shrink-0" />
+              <span>Instant enquiry notification to your team</span>
+            </li>
+          </ul>
+          <a href="/ai-receptionist-hvac" class="link inline-flex items-center gap-1 mt-6">Learn more</a>
+        </div>
+      </AnimatedReveal>
+      <AnimatedReveal delay={0.15} once>
+        <div class="card h-full">
+          <div class="flex items-center gap-3 mb-6">
+            <RefreshCw className="w-6 h-6 text-[#3978F6]" />
+            <span class="text-xl font-semibold text-navy-deep">AI Lead Recovery</span>
+          </div>
+          <h3 class="text-xl font-semibold text-navy-deep mb-3">Recover lost customer enquiries</h3>
+          <p class="text-[#6B7280] leading-relaxed mb-6">
+            Help your business identify and act on missed customer enquiries, delayed responses and lost opportunities — so enquiries already paid for aren't left to go cold.
+          </p>
+          <ul class="space-y-3 text-sm text-[#6B7280] leading-relaxed">
+            <li class="flex items-start gap-3">
+              <CheckCircle2 className="w-4 h-4 text-[#10B981] mt-0.5 shrink-0" />
+              <span>Identify missed or mishandled enquiries</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <CheckCircle2 className="w-4 h-4 text-[#10B981] mt-0.5 shrink-0" />
+              <span>Act on delayed customer responses</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <CheckCircle2 className="w-4 h-4 text-[#10B981] mt-0.5 shrink-0" />
+              <span>Turn lost opportunities back into live jobs</span>
+            </li>
+          </ul>
+          <a href="/ai-lead-recovery" class="link inline-flex items-center gap-1 mt-6">Learn more</a>
+        </div>
+      </AnimatedReveal>
+    </div>
+
+    <div class="text-center">
+      <a href="/contact" class="btn btn--primary px-8 py-4">Request a Demo</a>
+    </div>
+  </div>
+</section>

@@ -1,0 +1,54 @@
+---
+import { AnimatedReveal } from '@/components/AnimatedReveal.tsx';
+import { ArrowRight } from 'lucide-react';
+---
+
+<section class="section section--light" id="how-it-works">
+  <div class="container">
+    <div class="text-center mb-16 md:mb-20 max-w-3xl mx-auto">
+      <span class="badge badge--brand mb-4 inline-block">How it works</span>
+      <h2 class="text-3xl md:text-4.5xl font-semibold tracking-tight leading-tight text-navy-deep mb-4">
+        From first ring to customer on your calendar.
+      </h2>
+      <p class="text-lg text-[#6B7280] leading-relaxed">
+        The AI receptionist handles the call so your team can focus on the job.
+      </p>
+    </div>
+
+    <div class="max-w-4xl mx-auto">
+      <div class="grid md:grid-cols-4 gap-8 mb-12 relative">
+        {/* Connector line */}
+        <div class="hidden md:block absolute left-1/2 top-0 bottom-0 w-px bg-[#E5E7EB] z-0" />
+
+        <AnimatedReveal delay={0} once>
+          <div class="text-center md:text-left relative z-10">
+            <div class="w-10 h-10 rounded-full bg-[#3978F6] text-white flex items-center justify-center mx-auto md:mx-0 mb-4 font-bold text-lg">1</div>
+            <h3 class="text-lg font-semibold text-navy-deep mb-2">Customer calls</h3>
+            <p class="text-sm text-[#6B7280]">A homeowner calls your business number — any time, day or night.</p>
+          </div>
+        </AnimatedReveal>
+        <AnimatedReveal delay={0.1} once>
+          <div class="text-center md:text-center relative z-10">
+            <div class="w-10 h-10 rounded-full bg-[#3978F6] text-white flex items-center justify-center mx-auto mb-4 font-bold text-lg">2</div>
+            <h3 class="text-lg font-semibold text-navy-deep mb-2">AI answers</h3>
+            <p class="text-sm text-[#6B7280]">The AI receptionist picks up, greets the customer and listens.</p>
+          </div>
+        </AnimatedReveal>
+        <AnimatedReveal delay={0.2} once>
+          <div class="text-center md:text-right relative z-10">
+            <div class="w-10 h-10 rounded-full bg-[#3978F6] text-white flex items-center justify-center mx-auto md:mx-0 mb-4 font-bold text-lg">3</div>
+            <h3 class="text-lg font-semibold text-navy-deep mb-2">Details collected</h3>
+            <p class="text-sm text-[#6B7280]">Name, address, phone and the HVAC issue are captured in the conversation.</p>
+          </div>
+        </AnimatedReveal>
+        <AnimatedReveal delay={0.3} once>
+          <div class="text-center relative z-10">
+            <div class="w-10 h-10 rounded-full bg-[#3978F6] text-white flex items-center justify-center mx-auto mb-4 font-bold text-lg">4</div>
+            <h3 class="text-lg font-semibold text-navy-deep mb-2">Team notified</h3>
+            <p class="text-sm text-[#6B7280]">Your team gets the enquiry immediately — with emergency calls flagged first.</p>
+          </div>
+        </AnimatedReveal>
+      </div>
+    </div>
+  </div>
+</section>

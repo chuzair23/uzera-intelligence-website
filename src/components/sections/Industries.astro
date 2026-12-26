@@ -1,0 +1,55 @@
+---
+import { AnimatedReveal } from '@/components/AnimatedReveal.tsx';
+---
+
+<section class="section section--light" id="industries">
+  <div class="container">
+    <div class="text-center mb-16 md:mb-20 max-w-3xl mx-auto">
+      <span class="badge badge--brand mb-4 inline-block">Industries served</span>
+      <h2 class="text-3xl md:text-4.5xl font-semibold tracking-tight leading-tight text-navy-deep mb-4">
+        Starting with HVAC. Built to expand.
+      </h2>
+      <p class="text-lg text-[#6B7280] leading-relaxed">
+        Our first market is US heating, ventilation and air conditioning contractors. As Uzera Intelligence grows, the same approach applies to other service trades.
+      </p>
+    </div>
+
+    <div class="grid md:grid-cols-3 gap-8">
+      <AnimatedReveal delay={0} once>
+        <div class="card h-full">
+          <div class="flex items-center gap-3 mb-4">
+            <div class="w-8 h-8 rounded-full bg-[#3978F6]/10 text-[#3978F6] flex items-center justify-center font-bold">HVAC</div>
+            <span class="text-lg font-semibold text-navy-deep">Heating &amp; Cooling</span>
+          </div>
+          <p class="text-[#6B7280] text-sm leading-relaxed">
+            AI receptionist and lead recovery for HVAC contractors — after-hours calls, emergency classification and enquiry capture.
+          </p>
+        </div>
+      </AnimatedReveal>
+      <AnimatedReveal delay={0.1} once>
+        <div class="card h-full">
+          <div class="flex items-center gap-3 mb-4">
+            <div class="w-8 h-8 rounded-full bg-[#071A38]/5 text-[#071A38] flex items-center justify-center font-bold">PL</div>
+            <span class="text-lg font-semibold text-navy-deep">Plumbing</span>
+          </div>
+          <p class="text-[#6B7280] text-sm leading-relaxed">
+            Coming soon. Same AI call-answering approach adapted for plumbing service businesses.
+          </p>
+          <div class="mt-6 pt-6 border-t border-[#E5E7EB] text-xs text-[#6B7280] font-medium uppercase tracking-wider">Under development</div>
+        </div>
+      </AnimatedReveal>
+      <AnimatedReveal delay={0.2} once>
+        <div class="card h-full">
+          <div class="flex items-center gap-3 mb-4">
+            <div class="w-8 h-8 rounded-full bg-[#071A38]/5 text-[#071A38] flex items-center justify-center font-bold">EL</div>
+            <span class="text-lg font-semibold text-navy-deep">Electrical</span>
+          </div>
+          <p class="text-[#6B7280] text-sm leading-relaxed">
+            Coming soon. Same AI call-answering approach adapted for electrical contractors.
+          </p>
+          <div class="mt-6 pt-6 border-t border-[#E5E7EB] text-xs text-[#6B7280] font-medium uppercase tracking-wider">Under development</div>
+        </div>
+      </AnimatedReveal>
+    </div>
+  </div>
+</section>

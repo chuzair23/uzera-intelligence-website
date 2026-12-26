@@ -1,0 +1,49 @@
+---
+import { AnimatedReveal } from '@/components/AnimatedReveal.tsx';
+import { ShieldCheck, Zap, Clock, Target } from 'lucide-react';
+---
+
+<section class="section" id="why">
+  <div class="container">
+    <div class="text-center mb-16 md:mb-20 max-w-3xl mx-auto">
+      <span class="badge badge--brand mb-4 inline-block">Why Uzera Intelligence</span>
+      <h2 class="text-3xl md:text-4.5xl font-semibold tracking-tight leading-tight text-navy-deep mb-4">
+        Built for service businesses, not generic AI.
+      </h2>
+      <p class="text-lg text-[#6B7280] leading-relaxed">
+        Uzera Intelligence is a technology solutions company focused on practical AI for the trades. Our first product is built specifically around HVAC contractor workflows.
+      </p>
+    </div>
+
+    <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+      <AnimatedReveal delay={0} once>
+        <div class="text-center p-8 rounded-2xl border border-[#E5E7EB] bg-white">
+          <ShieldCheck className="w-8 h-8 text-[#3978F6] mx-auto mb-4" />
+          <h3 class="text-lg font-semibold text-navy-deep mb-2">Trustworthy</h3>
+          <p class="text-sm text-[#6B7280]">No fabricated claims — clear about what the AI can and cannot do.</p>
+        </div>
+      </AnimatedReveal>
+      <AnimatedReveal delay={0.1} once>
+        <div class="text-center p-8 rounded-2xl border border-[#E5E7EB] bg-white">
+          <Zap className="w-8 h-8 text-[#3978F6] mx-auto mb-4" />
+          <h3 class="text-lg font-semibold text-navy-deep mb-2">Fast to set up</h3>
+          <p class="text-sm text-[#6B7280]">Get started quickly so you can start capturing calls right away.</p>
+        </div>
+      </AnimatedReveal>
+      <AnimatedReveal delay={0.2} once>
+        <div class="text-center p-8 rounded-2xl border border-[#E5E7EB] bg-white">
+          <Clock className="w-8 h-8 text-[#3978F6] mx-auto mb-4" />
+          <h3 class="text-lg font-semibold text-navy-deep mb-2">Always on</h3>
+          <p class="text-sm text-[#6B7280]">Calls are answered after hours, on weekends and during busy periods.</p>
+        </div>
+      </AnimatedReveal>
+      <AnimatedReveal delay={0.3} once>
+        <div class="text-center p-8 rounded-2xl border border-[#E5E7EB] bg-white">
+          <Target className="w-8 h-8 text-[#3978F6] mx-auto mb-4" />
+          <h3 class="text-lg font-semibold text-navy-deep mb-2">HVAC-focused</h3>
+          <p class="text-sm text-[#6B7280]">Built around the language and urgency of heating and cooling service calls.</p>
+        </div>
+      </AnimatedReveal>
+    </div>
+  </div>
+</section>

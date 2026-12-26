@@ -1,0 +1,206 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import Header from '@/components/Header.astro';
+import Footer from '@/components/Footer.astro';
+import SectionHeading from '@/components/SectionHeading.astro';
+import { AnimatedReveal } from '@/components/AnimatedReveal.tsx';
+---
+
+<BaseLayout
+  title="How It Works — Uzera Intelligence"
+  description="The customer journey with Uzera Intelligence — from first call to customer on your calendar. AI receptionist and AI lead recovery for HVAC contractors."
+  canonical="/how-it-works"
+  ogImage="/images/og-how-it-works.jpg"
+>
+  <Header />
+
+  <!-- Hero -->
+  <section class="relative pt-32 pb-24 md:pt-48 md:pb-32 overflow-hidden">
+    <div class="absolute inset-0 -z-10">
+      <div class="absolute top-0 left-1/2 -translate-x-1/2 w-[800px] h-[500px] bg-[#3978F6]/10 rounded-full blur-[120px] pointer-events-none" />
+    </div>
+    <div class="container relative">
+      <div class="text-center max-w-3xl mx-auto">
+        <span class="badge badge--brand inline-block mb-4 block">How it works</span>
+        <h2 class="text-4xl md:text-6xl font-semibold tracking-tight leading-tight text-navy-deep text-balance mb-6">
+          From first ring to customer on your calendar.
+        </h2>
+        <p class="text-lg md:text-xl text-[#6B7280] leading-relaxed mb-10">
+          A clear, four-step journey for every customer enquiry that comes through Uzera Intelligence.
+        </p>
+        <a href="/contact" class="btn btn--primary px-10 py-4 text-lg inline-block">
+          Request a Demo
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Steps -->
+  <section class="section" id="steps">
+    <div class="container">
+      <div class="max-w-5xl mx-auto relative">
+        <div class="hidden md:block absolute left-1/2 top-[80px] bottom-[80px] w-px bg-[#E5E7EB]" />
+
+        <AnimatedReveal delay={0} once>
+          <div class="flex items-start gap-8 mb-20 md:mb-24">
+            <div class="w-12 h-12 rounded-full bg-[#3978F6] text-white flex items-center justify-center font-bold text-lg shrink-0 shadow-lg">1</div>
+            <div>
+              <h3 class="text-xl font-semibold text-navy-deep mb-3">Customer calls</h3>
+              <p class="text-[#6B7280] leading-relaxed">
+                A homeowner calls your business number — with a heating or cooling problem, any time of day or night.
+              </p>
+            </div>
+          </div>
+        </AnimatedReveal>
+        <AnimatedReveal delay={0.15} once>
+          <div class="flex items-start gap-8 mb-20 md:mb-24">
+            <div class="w-12 h-12 rounded-full bg-[#3978F6] text-white flex items-center justify-center font-bold text-lg shrink-0 shadow-lg">2</div>
+            <div>
+              <h3 class="text-xl font-semibold text-navy-deep mb-3">AI answers</h3>
+              <p class="text-[#6B7280] leading-relaxed">
+                The Uzera AI receptionist answers, greets the customer and listens to what they need.
+              </p>
+            </div>
+          </div>
+        </AnimatedReveal>
+        <AnimatedReveal delay={0.3} once>
+          <div class="flex items-start gap-8 mb-20 md:mb-24">
+            <div class="w-12 h-12 rounded-full bg-[#3978F6] text-white flex items-center justify-center font-bold text-lg shrink-0 shadow-lg">3</div>
+            <div>
+              <h3 class="text-xl font-semibold text-navy-deep mb-3">Details collected</h3>
+              <p class="text-[#6B7280] leading-relaxed">
+                Name, address, phone number and the HVAC issue are captured during the conversation.
+              </p>
+            </div>
+          </div>
+        </AnimatedReveal>
+        <AnimatedReveal delay={0.45} once>
+          <div class="flex items-start gap-8">
+            <div class="w-12 h-12 rounded-full bg-[#3978F6] text-white flex items-center justify-center font-bold text-lg shrink-0 shadow-lg">4</div>
+            <div>
+              <h3 class="text-xl font-semibold text-navy-deep mb-3">Your team follows up</h3>
+              <p class="text-[#6B7280] leading-relaxed">
+                The enquiry is sent to your team immediately, with emergency calls flagged first so nothing urgent waits.
+              </p>
+            </div>
+          </div>
+        </AnimatedReveal>
+      </div>
+    </div>
+  </section>
+
+  <!-- Call flow visual -->
+  <section class="section section--light" id="call-flow">
+    <div class="container">
+      <SectionHeading title="The call, step by step" subtitle="What happens inside each conversation" />
+
+      <div class="relative rounded-3xl border border-[#E5E7EB] bg-white shadow-sm overflow-hidden">
+        <div class="bg-[#071A38] px-5 py-3 flex items-center gap-2 border-b border-[#E5E7EB]/30">
+          <div class="flex items-center gap-1">
+            <div class="h-2 w-2 rounded-full bg-[#10B981] animate-pulse" />
+            <div class="h-2 w-2 rounded-full bg-[#10B981] animate-pulse" style="animation-delay: 0.2s" />
+            <div class="h-2 w-2 rounded-full bg-[#10B981] animate-pulse" style="animation-delay: 0.4s" />
+          </div>
+          <span class="text-xs font-medium text-[#E5E7EB] tracking-widest">Uzera AI Receptionist — Call Flow</span>
+        </div>
+        <div class="p-6 h-96 overflow-y-auto space-y-4">
+          <div class="flex gap-3">
+            <div class="flex-shrink-0 w-8 h-8 rounded-full bg-[#F5F7FB] flex items-center justify-center text-navy-deep text-xs font-bold">C</div>
+            <div class="flex-1">
+              <div class="bg-[#F5F7FB] rounded-xl p-3 max-w-[240px]">
+                <p class="text-sm text-navy-deep leading-relaxed">Hi, my air conditioner stopped working this afternoon.</p>
+              </div>
+            </div>
+          </div>
+          <div class="flex gap-3 justify-end">
+            <div class="flex-shrink-0 w-8 h-8 rounded-full bg-[#3978F6] flex items-center justify-center text-white text-xs font-bold">AI</div>
+            <div class="flex-1">
+              <div class="bg-[#3978F6]/10 rounded-xl p-3 border border-[#3978F6]/20 max-w-[260px]">
+                <p class="text-sm text-[#3978F6] leading-relaxed">I'm sorry to hear that. Can I get your name, address and phone number?</p>
+              </div>
+            </div>
+          </div>
+          <div class="flex gap-3">
+            <div class="flex-shrink-0 w-8 h-8 rounded-full bg-[#F5F7FB] flex items-center justify-center text-navy-deep text-xs font-bold">C</div>
+            <div class="flex-1">
+              <div class="bg-[#F5F7FB] rounded-xl p-3 max-w-[260px]">
+                <p class="text-sm text-navy-deep leading-relaxed">David Chen, 318 Pine Street, 555-0187.</p>
+              </div>
+            </div>
+          </div>
+          <div class="flex gap-3 justify-end">
+            <div class="flex-shrink-0 w-8 h-8 rounded-full bg-[#3978F6] flex items-center justify-center text-white text-xs font-bold">AI</div>
+            <div class="flex-1">
+              <div class="bg-[#3978F6]/10 rounded-xl p-3 border border-[#3978F6]/20 max-w-[260px]">
+                <p class="text-sm text-[#3978F6] leading-relaxed">And what's the problem — is it not cooling at all, or blowing warm air?</p>
+              </div>
+            </div>
+          </div>
+          <div class="flex gap-3">
+            <div class="flex-shrink-0 w-8 h-8 rounded-full bg-[#F5F7FB] flex items-center justify-center text-navy-deep text-xs font-bold">C</div>
+            <div class="flex-1">
+              <div class="bg-[#F5F7FB] rounded-xl p-3 max-w-[240px]">
+                <p class="text-sm text-navy-deep leading-relaxed">Blowing warm air. It's about 12 years old.</p>
+              </div>
+            </div>
+          </div>
+          <div class="flex gap-3 justify-end">
+            <div class="flex-shrink-0 w-8 h-8 rounded-full bg-[#3978F6] flex items-center justify-center text-white text-xs font-bold">AI</div>
+            <div class="flex-1">
+              <div class="bg-[#3978F6]/10 rounded-xl p-3 border border-[#3978F6]/20 max-w-[260px]">
+                <p class="text-sm text-[#3978F6] leading-relaxed">Thanks David. I've noted a cooling issue on a 12-year-old system. Our team will call you back shortly.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- What happens after -->
+  <section class="section" id="after">
+    <div class="container">
+      <div class="grid md:grid-cols-3 gap-8">
+        <AnimatedReveal delay={0} once>
+          <div class="card">
+            <div class="w-10 h-10 rounded-xl bg-[#F5F7FB] flex items-center justify-center text-navy-deep mb-6 font-bold text-xl">📞</div>
+            <h3 class="text-xl font-semibold text-navy-deep mb-3">Same day</h3>
+            <p class="text-[#6B7280] leading-relaxed">Your team receives the enquiry and calls the customer back.</p>
+          </div>
+        </AnimatedReveal>
+        <AnimatedReveal delay={0.15} once>
+          <div class="card">
+            <div class="w-10 h-10 rounded-xl bg-[#F5F7FB] flex items-center justify-center text-navy-deep mb-6 font-bold text-xl">🛠️</div>
+            <h3 class="text-xl font-semibold text-navy-deep mb-3">Service visit</h3>
+            <p class="text-[#6B7280] leading-relaxed">A technician diagnoses the problem and quotes the repair or replacement.</p>
+          </div>
+        </AnimatedReveal>
+        <AnimatedReveal delay={0.3} once>
+          <div class="card">
+            <div class="w-10 h-10 rounded-xl bg-[#F5F7FB] flex items-center justify-center text-navy-deep mb-6 font-bold text-xl">✅</div>
+            <h3 class="text-xl font-semibold text-navy-deep mb-3">Job complete</h3>
+            <p class="text-[#6B7280] leading-relaxed">The heating or cooling problem is fixed — and the customer is taken care of.</p>
+          </div>
+        </AnimatedReveal>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="section" id="cta">
+    <div class="container">
+      <div class="rounded-3xl bg-[#071A38] p-10 md:p-16 text-white overflow-hidden relative">
+        <div class="absolute top-0 right-0 w-[400px] h-[400px] bg-[#3978F6]/10 rounded-full blur-[100px] -mt-20 -mr-20" />
+        <div class="relative max-w-2xl mx-auto text-center">
+          <h2 class="text-3xl md:text-4xl font-semibold tracking-tight leading-tight mb-6">See the full journey</h2>
+          <p class="text-[#9CA3AF] text-lg mb-10 leading-relaxed">
+            Request a demo and we'll walk you through how Uzera Intelligence handles your customer calls.
+          </p>
+          <a href="/contact" class="btn btn--primary px-10 py-4 text-lg inline-block">Request a Demo</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <Footer />
+</BaseLayout>

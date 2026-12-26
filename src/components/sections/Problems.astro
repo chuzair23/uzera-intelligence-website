@@ -1,0 +1,53 @@
+---
+import { AnimatedReveal } from '@/components/AnimatedReveal.tsx';
+---
+
+<section class="section section--light" id="problems">
+  <div class="container">
+    <div class="text-center mb-16 md:mb-20 max-w-3xl mx-auto">
+      <span class="badge badge--brand mb-4 inline-block">The problem</span>
+      <h2 class="text-3xl md:text-4.5xl font-semibold tracking-tight leading-tight text-navy-deep mb-4">
+        Missed calls mean missed revenue.
+      </h2>
+      <p class="text-lg text-[#6B7280] leading-relaxed">
+        When HVAC contractors are on a job site or driving between calls, the phone keeps ringing. Every missed call is a customer who may not call back — and a competitor who will.
+      </p>
+    </div>
+
+    <div class="grid md:grid-cols-3 gap-8">
+      <AnimatedReveal delay={0} once>
+        <div class="card">
+          <div class="w-10 h-10 rounded-xl bg-[#F5F7FB] flex items-center justify-center text-navy-deep mb-6 font-bold text-xl">
+            📞
+          </div>
+          <h3 class="text-xl font-semibold text-navy-deep mb-3">Calls go unanswered</h3>
+          <p class="text-[#6B7280] leading-relaxed">
+            Technicians are in the field and office staff are on other lines. Calls after hours go straight to voicemail — and many customers hang up.
+          </p>
+        </div>
+      </AnimatedReveal>
+      <AnimatedReveal delay={0.1} once>
+        <div class="card">
+          <div class="w-10 h-10 rounded-xl bg-[#F5F7FB] flex items-center justify-center text-navy-deep mb-6 font-bold text-xl">
+            ⏱️
+          </div>
+          <h3 class="text-xl font-semibold text-navy-deep mb-3">Slow response loses jobs</h3>
+          <p class="text-[#6B7280] leading-relaxed">
+            Homeowners with a heating emergency expect a fast callback. A delayed reply often means they hire the next company they find.
+          </p>
+        </div>
+      </AnimatedReveal>
+      <AnimatedReveal delay={0.2} once>
+        <div class="card">
+          <div class="w-10 h-10 rounded-xl bg-[#F5F7FB] flex items-center justify-center text-navy-deep mb-6 font-bold text-xl">
+            📋
+          </div>
+          <h3 class="text-xl font-semibold text-navy-deep mb-3">Customer details slip through</h3>
+          <p class="text-[#6B7280] leading-relaxed">
+            When a call is answered in a rush, the address, system type and urgency aren't always captured — so no follow-up happens.
+          </p>
+        </div>
+      </AnimatedReveal>
+    </div>
+  </div>
+</section>

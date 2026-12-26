@@ -1,0 +1,72 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import Header from '@/components/Header.astro';
+import Footer from '@/components/Footer.astro';
+import SectionHeading from '@/components/SectionHeading.astro';
+import { Hero } from '@/components/Hero.tsx';
+import ProblemSection from '@/components/sections/Problems.astro';
+import SolutionSection from '@/components/sections/Solutions.astro';
+import HowItWorksSection from '@/components/sections/HowItWorks.astro';
+import WhySection from '@/components/sections/Why.astro';
+import IndustriesSection from '@/components/sections/Industries.astro';
+import FAQSection from '@/components/sections/FAQ.astro';
+import CTASection from '@/components/sections/CTA.astro';
+---
+
+<BaseLayout
+  title="Home"
+  description="Practical AI solutions that help service businesses answer customers, capture enquiries and operate more efficiently. AI receptionist and AI lead recovery for HVAC contractors."
+  canonical="/"
+  ogImage="/images/og-default.svg"
+>
+  <Header />
+  <Hero client:load />
+  <ProblemSection />
+  <SolutionSection />
+  <HowItWorksSection />
+  <WhySection />
+  <IndustriesSection />
+  <FAQSection />
+  <CTASection />
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Does the AI book appointments?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Not at launch. The AI receptionist answers calls, collects customer details, identifies the HVAC issue and notifies your team. Appointment booking is under development."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What happens with emergency calls?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Emergency calls are flagged as urgent and sent to your team immediately so they can be prioritised. The AI does not dispatch technicians itself."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is this only for HVAC businesses?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Our first focus is US HVAC contractors. Plumbing and electrical are planned for the future and marked as under development on this site."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I get started?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Request a demo from the contact page or footer, and we'll show you how the AI receptionist works for your business."
+          }
+        }
+      ]
+    }
+  </script>
+  <Footer />
+</BaseLayout>

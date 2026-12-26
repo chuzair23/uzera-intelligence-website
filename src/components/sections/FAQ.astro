@@ -1,0 +1,62 @@
+---
+import { AnimatedReveal } from '@/components/AnimatedReveal.tsx';
+import { ChevronDown } from 'lucide-react';
+---
+
+<section class="section" id="faq">
+  <div class="container">
+    <div class="text-center mb-16 md:mb-20 max-w-3xl mx-auto">
+      <span class="badge badge--brand mb-4 inline-block">Frequently asked questions</span>
+      <h2 class="text-3xl md:text-4.5xl font-semibold tracking-tight leading-tight text-navy-deep mb-4">
+        Questions you might have.
+      </h2>
+    </div>
+
+    <div class="max-w-2xl mx-auto space-y-4">
+      <AnimatedReveal delay={0} once>
+        <details class="group border border-[#E5E7EB] rounded-xl">
+          <summary class="flex items-center justify-between p-6 text-navy-deep font-medium list-none cursor-pointer">
+            Does the AI book appointments?
+            <ChevronDown className="w-4 h-4 text-[#6B7280] group-open:rotate-180 transition-transform" />
+          </summary>
+          <div class="border-t border-[#E5E7EB]/30 pb-6 px-6 text-[#6B7280] leading-relaxed">
+            Not at launch. The AI receptionist answers calls, collects customer details, identifies the HVAC issue and notifies your team. Appointment booking is under development and will be clearly marked when available.
+          </div>
+        </details>
+      </AnimatedReveal>
+      <AnimatedReveal delay={0.1} once>
+        <details class="group border border-[#E5E7EB] rounded-xl">
+          <summary class="flex items-center justify-between p-6 text-navy-deep font-medium list-none cursor-pointer">
+            What happens with emergency calls?
+            <ChevronDown className="w-4 h-4 text-[#6B7280] group-open:rotate-180 transition-transform" />
+          </summary>
+          <div class="border-t border-[#E5E7EB]/30 pb-6 px-6 text-[#6B7280] leading-relaxed">
+            Emergency calls are flagged as urgent and sent to your team immediately so they can be prioritised. The AI does not dispatch technicians itself.
+          </div>
+        </details>
+      </AnimatedReveal>
+      <AnimatedReveal delay={0.2} once>
+        <details class="group border border-[#E5E7EB] rounded-xl">
+          <summary class="flex items-center justify-between p-6 text-navy-deep font-medium list-none cursor-pointer">
+            Is this only for HVAC businesses?
+            <ChevronDown className="w-4 h-4 text-[#6B7280] group-open:rotate-180 transition-transform" />
+          </summary>
+          <div class="border-t border-[#E5E7EB]/30 pb-6 px-6 text-[#6B7280] leading-relaxed">
+            Our first focus is US HVAC contractors. Plumbing and electrical are planned for the future and marked as under development on this site.
+          </div>
+        </details>
+      </AnimatedReveal>
+      <AnimatedReveal delay={0.3} once>
+        <details class="group border border-[#E5E7EB] rounded-xl">
+          <summary class="flex items-center justify-between p-6 text-navy-deep font-medium list-none cursor-pointer">
+            How do I get started?
+            <ChevronDown className="w-4 h-4 text-[#6B7280] group-open:rotate-180 transition-transform" />
+          </summary>
+          <div class="border-t border-[#E5E7EB]/30 pb-6 px-6 text-[#6B7280] leading-relaxed">
+            Request a demo from the contact page or footer, and we'll show you how the AI receptionist works for your business.
+          </div>
+        </details>
+      </AnimatedReveal>
+    </div>
+  </div>
+</section>

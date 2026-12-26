@@ -1,0 +1,30 @@
+{
+  "name": "uzera-intelligence-website",
+  "type": "module",
+  "version": "1.0.0",
+  "description": "Uzera Intelligence — premium AI solutions website for service businesses",
+  "scripts": {
+    "dev": "astro dev",
+    "start": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview",
+    "astro": "astro"
+  },
+  "dependencies": {
+    "@astrojs/react": "^4.2.0",
+    "@astrojs/sitemap": "^3.7.8",
+    "@astrojs/tailwind": "^6.0.0",
+    "@types/react": "^19.1.0",
+    "@types/react-dom": "^19.1.0",
+    "astro": "^5.9.0",
+    "lucide-react": "^0.475.0",
+    "motion": "^12.4.0",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "tailwindcss": "^3.4.17"
+  },
+  "devDependencies": {
+    "@astrojs/check": "^0.9.0",
+    "typescript": "^5.8.0"
+  }
+}
