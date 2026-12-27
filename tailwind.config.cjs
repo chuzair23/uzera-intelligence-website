@@ -25,6 +25,9 @@ module.exports = {
       },
       fontSize: {
         '4.5xl': ['2.25rem', { lineHeight: '2.5rem', letterSpacing: '-0.02em' }],
+        '5xl': ['3rem', { lineHeight: '1', letterSpacing: '-0.02em' }],
+        '6xl': ['3.75rem', { lineHeight: '1', letterSpacing: '-0.03em' }],
+        '7xl': ['4.5rem', { lineHeight: '1', letterSpacing: '-0.03em' }],
       },
       animation: {
         'fade-in': 'fadeIn 0.7s ease-out forwards',
@@ -48,6 +51,18 @@ module.exports = {
       spacing: {
         '18': '4.5rem',
         '22': '5.5rem',
+        '26': '6.5rem',
+        '28': '7rem',
+      },
+      backgroundImage: {
+        'gradient-brand': 'linear-gradient(135deg, #071A38 0%, #0B1630 100%)',
+        'gradient-brand-subtle': 'linear-gradient(135deg, rgba(7, 26, 56, 0.05) 0%, rgba(57, 120, 246, 0.10) 100%)',
+        'gradient-brand-light': 'linear-gradient(135deg, rgba(57, 120, 246, 0.10) 0%, rgba(7, 26, 56, 0.05) 100%)',
+      },
+      borderRadius: {
+        'xl': '0.75rem',
+        '2xl': '1rem',
+        '3xl': '1.5rem',
       },
     },
   },
