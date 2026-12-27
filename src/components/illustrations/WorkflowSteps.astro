@@ -1,0 +1,70 @@
+---
+interface Props {
+  className?: string;
+}
+
+const { className = '' } = Astro.props;
+
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  width="100%"
+  height="100%"
+  viewBox="0 0 900 200"
+  fill="none"
+  class={className}
+  role="img"
+  aria-label="Consultative methodology: Understand, Analyze, Design, Implement, Improve"
+>
+  <defs>
+    <linearGradient id="step-node-gradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3978F6" />
+      <stop offset="100%" stop-color="#071A38" />
+    </linearGradient>
+    <marker id="step-arrow" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto">
+      <path d="M0,0 L0,6 L9,3 Z" fill="#3978F6" />
+    </marker>
+  </defs>
+
+  <!-- Connector line -->
+  <path
+    d="M80 100 L820 100"
+    stroke="#0B1630"
+    strokeWidth="3"
+    strokeLinecap="round"
+    fill="none"
+    opacity="0.2"
+  />
+  <path d="M80 100 L820 100" stroke="#3978F6" strokeWidth="3" strokeLinecap="round" fill="none" marker-end="url(#step-arrow)" opacity="0.7" />
+
+  <!-- Steps -->
+  <g class="step" transform="translate(80, 0)">
+    <circle cx="0" cy="0" r="24" fill="url(#step-node-gradient)" />
+    <circle cx="0" cy="0" r="8" fill="#FFFFFF" opacity="0.9" />
+    <text x="0" y="40" text-anchor="middle" fill="#071A38" font-family="system-ui, sans-serif" font-weight="800" font-size="14" letter-spacing="0.05em">01</text>
+    <text x="0" y="62" text-anchor="middle" fill="#071A38" font-family="system-ui, sans-serif" font-weight="700" font-size="13">Understand</text>
+  </g>
+  <g class="step" transform="translate(285, 0)">
+    <circle cx="0" cy="0" r="24" fill="url(#step-node-gradient)" />
+    <circle cx="0" cy="0" r="8" fill="#FFFFFF" opacity="0.9" />
+    <text x="0" y="40" text-anchor="middle" fill="#071A38" font-family="system-ui, sans-serif" font-weight="800" font-size="14" letter-spacing="0.05em">02</text>
+    <text x="0" y="62" text-anchor="middle" fill="#071A38" font-family="system-ui, sans-serif" font-weight="700" font-size="13">Analyze</text>
+  </g>
+  <g class="step" transform="translate(490, 0)">
+    <circle cx="0" cy="0" r="24" fill="url(#step-node-gradient)" />
+    <circle cx="0" cy="0" r="8" fill="#FFFFFF" opacity="0.9" />
+    <text x="0" y="40" text-anchor="middle" fill="#071A38" font-family="system-ui, sans-serif" font-weight="800" font-size="14" letter-spacing="0.05em">03</text>
+    <text x="0" y="62" text-anchor="middle" fill="#071A38" font-family="system-ui, sans-serif" font-weight="700" font-size="13">Design</text>
+  </g>
+  <g class="step" transform="translate(695, 0)">
+    <circle cx="0" cy="0" r="24" fill="url(#step-node-gradient)" />
+    <circle cx="0" cy="0" r="8" fill="#FFFFFF" opacity="0.9" />
+    <text x="0" y="40" text-anchor="middle" fill="#071A38" font-family="system-ui, sans-serif" font-weight="800" font-size="14" letter-spacing="0.05em">04</text>
+    <text x="0" y="62" text-anchor="middle" fill="#071A38" font-family="system-ui, sans-serif" font-weight="700" font-size="13">Implement</text>
+  </g>
+  <g class="step" transform="translate(820, -30)">
+    <circle cx="0" cy="30" r="24" fill="url(#step-node-gradient)" />
+    <circle cx="0" cy="30" r="8" fill="#FFFFFF" opacity="0.9" />
+    <text x="0" y="70" text-anchor="middle" fill="#071A38" font-family="system-ui, sans-serif" font-weight="800" font-size="14" letter-spacing="0.05em">05</text>
+    <text x="0" y="92" text-anchor="middle" fill="#071A38" font-family="system-ui, sans-serif" font-weight="700" font-size="13">Improve</text>
+  </g>
+</svg>

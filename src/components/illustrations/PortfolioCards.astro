@@ -1,0 +1,55 @@
+---
+interface Props {
+  className?: string;
+}
+
+const { className = '' } = Astro.props;
+
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  width="100%"
+  height="100%"
+  viewBox="0 0 400 200"
+  fill="none"
+  class={className}
+  role="img"
+  aria-label="Portfolio item visual wrapper"
+>
+  <defs>
+    <linearGradient id="portfolio-border-gradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3978F6" />
+      <stop offset="100%" stop-color="#071A38" />
+    </linearGradient>
+  </defs>
+
+  <!-- Badge corner accent -->
+  <path
+    d="M0 0 L40 0 L0 40 Z"
+    fill="#071A38"
+  />
+  <path
+    d="M0 0 L40 0 L0 40 Z"
+    fill="url(#portfolio-border-gradient)"
+    opacity="0.3"
+  />
+
+  <!-- Thin decorative frame -->
+  <path
+    d="M40 10 L390 10 L390 190 L40 190 Z"
+    fill="none"
+    stroke="#0B1630"
+    strokeWidth="1"
+    opacity="0.15"
+  />
+  <path
+    d="M40 10 L390 10 L390 190 L40 190 Z"
+    fill="none"
+    stroke="url(#portfolio-border-gradient)"
+    strokeWidth="1"
+    opacity="0.4"
+  />
+
+  <!-- Center node -->
+  <circle cx="215" cy="100" r="6" fill="#3978F6" />
+  <circle cx="215" cy="100" r="2" fill="#FFFFFF" />
+</svg>
