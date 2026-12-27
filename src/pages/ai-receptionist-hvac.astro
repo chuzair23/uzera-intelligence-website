@@ -1,203 +1,24 @@
 ---
 import BaseLayout from '@/layouts/BaseLayout.astro';
-import SectionHeading from '@/components/SectionHeading.astro';
-import { AnimatedReveal } from '@/components/AnimatedReveal.tsx';
-import ReceptionistHero from '@/components/ReceptionistHero.tsx';
-import { Phone } from 'lucide-react';
 ---
 
 <BaseLayout
-  title="AI Receptionist for HVAC Companies"
-  description="AI receptionist for HVAC companies — AI phone answering service for HVAC contractors. After-hours call answering, customer information collection, HVAC problem identification, emergency classification and enquiry notifications. Request a demo."
+  title="AI Receptionist for HVAC"
+  description="AI Receptionist for HVAC contractors. AI-powered call answering and enquiry capture for HVAC contractors. Our first product campaign."
   canonical="/ai-receptionist-hvac"
   ogImage="/images/og-default.svg"
   navPath="/ai-receptionist-hvac"
 >
-  <ReceptionistHero client:load />
-
-  <!-- Missed calls problem -->
-  <section class="section section--light" id="missed-calls">
-    <div class="container">
-      <div class="grid lg:grid-cols-2 gap-16 items-center">
-        <div>
-          <span class="badge badge--brand mb-4 inline-block">The problem</span>
-          <h2 class="text-3xl md:text-4.5xl font-semibold tracking-tight leading-tight text-navy-deep mb-6">Missed calls cost HVAC contractors jobs</h2>
-          <p class="text-lg text-[#6B7280] leading-relaxed mb-8 max-w-lg">
-            When technicians are on a job site and the office line rings, calls go unanswered. After hours, they go to voicemail. Homeowners with a heating emergency don't wait — they call the next contractor.
-          </p>
-          <ul class="space-y-5 text-[#6B7280] leading-relaxed">
-            <li class="flex items-start gap-3">
-              <span class="text-[#10B981] font-bold shrink-0">✓</span>
-              <span>Every missed call is a potential customer you may never hear from again</span>
-            </li>
-            <li class="flex items-start gap-3">
-              <span class="text-[#10B981] font-bold shrink-0">✓</span>
-              <span>After-hours voicemails are often never returned</span>
-            </li>
-            <li class="flex items-start gap-3">
-              <span class="text-[#10B981] font-bold shrink-0">✓</span>
-              <span>Customer details and the nature of the problem are lost when calls are rushed</span>
-            </li>
-          </ul>
-        </div>
-        <div class="relative">
-          <div class="absolute inset-0 bg-[#071A38]/30 rounded-2xl blur-[40px]" />
-          <div class="relative rounded-2xl border border-[#071A38]/10 bg-white/90 backdrop-blur-sm p-8">
-            <div class="flex items-center gap-3 mb-6">
-              <svg class="w-6 h-6 text-[#EF4444]" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" /></svg>
-              <span class="text-lg font-semibold text-navy-deep">After-hours enquiries</span>
-            </div>
-            <p class="text-[#6B7280] leading-relaxed">Calls outside business hours are still answered — and your team is notified first thing in the morning.</p>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Features -->
-  <section class="section" id="features">
-    <div class="container">
-      <SectionHeading title="What the AI receptionist does" subtitle="Practical capabilities built around HVAC service calls" />
-
-      <div class="grid md:grid-cols-3 gap-8">
-        <AnimatedReveal delay={0} once>
-          <div class="card">
-            <div class="w-10 h-10 rounded-xl bg-[#F5F7FB] flex items-center justify-center text-navy-deep mb-6 font-bold text-xl">📞</div>
-            <h3 class="text-xl font-semibold text-navy-deep mb-3">AI call answering</h3>
-            <p class="text-[#6B7280] leading-relaxed">The AI receptionist answers every incoming call, greets the customer and holds the conversation — day or night.</p>
-          </div>
-        </AnimatedReveal>
-        <AnimatedReveal delay={0.1} once>
-          <div class="card">
-            <div class="w-10 h-10 rounded-xl bg-[#F5F7FB] flex items-center justify-center text-navy-deep mb-6 font-bold text-xl">👤</div>
-            <h3 class="text-xl font-semibold text-navy-deep mb-3">Customer information collection</h3>
-            <p class="text-[#6B7280] leading-relaxed">Name, address, phone number and callback preference are captured during the call.</p>
-          </div>
-        </AnimatedReveal>
-        <AnimatedReveal delay={0.2} once>
-          <div class="card">
-            <div class="w-10 h-10 rounded-xl bg-[#F5F7FB] flex items-center justify-center text-navy-deep mb-6 font-bold text-xl">❄️</div>
-            <h3 class="text-xl font-semibold text-navy-deep mb-3">HVAC problem identification</h3>
-            <p class="text-[#6B7280] leading-relaxed">The conversation identifies the heating or cooling issue — furnace, air conditioner, heat pump or boiler.</p>
-          </div>
-        </AnimatedReveal>
-        <AnimatedReveal delay={0.3} once>
-          <div class="card">
-            <div class="w-10 h-10 rounded-xl bg-[#F5F7FB] flex items-center justify-center text-navy-deep mb-6 font-bold text-xl">🚨</div>
-            <h3 class="text-xl font-semibold text-navy-deep mb-3">Emergency classification</h3>
-            <p class="text-[#6B7280] leading-relaxed">No-heat or no-cooling situations are flagged as urgent so your team can prioritise them.</p>
-          </div>
-        </AnimatedReveal>
-        <AnimatedReveal delay={0.4} once>
-          <div class="card">
-            <div class="w-10 h-10 rounded-xl bg-[#F5F7FB] flex items-center justify-center text-navy-deep mb-6 font-bold text-xl">📲</div>
-            <h3 class="text-xl font-semibold text-navy-deep mb-3">Enquiry notifications</h3>
-            <p class="text-[#6B7280] leading-relaxed">Your team receives the call details immediately after the conversation ends.</p>
-          </div>
-        </AnimatedReveal>
-        <AnimatedReveal delay={0.5} once>
-          <div class="card">
-            <div class="w-10 h-10 rounded-xl bg-[#F5F7FB] flex items-center justify-center text-navy-deep mb-6 font-bold text-xl">🤝</div>
-            <h3 class="text-xl font-semibold text-navy-deep mb-3">Human handoff</h3>
-            <p class="text-[#6B7280] leading-relaxed">When a customer asks to speak with a person, the call is noted for a team member to follow up directly.</p>
-          </div>
-        </AnimatedReveal>
-      </div>
-    </div>
-  </section>
-
-  <!-- Call flow -->
-  <section class="section section--light" id="call-flow">
-    <div class="container">
-      <div class="text-center mb-16 md:mb-20 max-w-3xl mx-auto">
-        <span class="badge badge--brand mb-4 inline-block">Call flow</span>
-        <h2 class="text-3xl md:text-4.5xl font-semibold tracking-tight leading-tight text-navy-deep mb-4">What happens on each call</h2>
-        <p class="text-lg text-[#6B7280] leading-relaxed">A step-by-step look at the AI receptionist in action.</p>
-      </div>
-
-      <div class="max-w-4xl mx-auto grid md:grid-cols-4 gap-8 relative">
-        <div class="hidden md:block absolute left-1/2 top-[60px] bottom-[60px] w-px bg-[#E5E7EB] z-0" />
-
-        <AnimatedReveal delay={0} once>
-          <div class="text-center relative z-10">
-            <div class="w-12 h-12 rounded-full bg-[#3978F6] text-white flex items-center justify-center mx-auto mb-4 font-bold text-lg shadow-lg">1</div>
-            <div class="w-10 h-10 rounded-full bg-[#F5F7FB] flex items-center justify-center text-[#3978F6] mb-4">📞</div>
-            <h4 class="text-lg font-semibold text-navy-deep mb-2">Incoming call</h4>
-            <p class="text-sm text-[#6B7280]">Customer calls your business number.</p>
-          </div>
-        </AnimatedReveal>
-        <AnimatedReveal delay={0.1} once>
-          <div class="text-center relative z-10">
-            <div class="w-12 h-12 rounded-full bg-[#3978F6] text-white flex items-center justify-center mx-auto mb-4 font-bold text-lg shadow-lg">2</div>
-            <div class="w-10 h-10 rounded-full bg-[#F5F7FB] flex items-center justify-center text-[#3978F6] mb-4">🤖</div>
-            <h4 class="text-lg font-semibold text-navy-deep mb-2">AI answers</h4>
-            <p class="text-sm text-[#6B7280]">Receptionist greets and listens.</p>
-          </div>
-        </AnimatedReveal>
-        <AnimatedReveal delay={0.2} once>
-          <div class="text-center relative z-10">
-            <div class="w-12 h-12 rounded-full bg-[#3978F6] text-white flex items-center justify-center mx-auto mb-4 font-bold text-lg shadow-lg">3</div>
-            <div class="w-10 h-10 rounded-full bg-[#F5F7FB] flex items-center justify-center text-[#3978F6] mb-4">📝</div>
-            <h4 class="text-lg font-semibold text-navy-deep mb-2">Details collected</h4>
-            <p class="text-sm text-[#6B7280]">Name, address, phone, problem.</p>
-          </div>
-        </AnimatedReveal>
-        <AnimatedReveal delay={0.3} once>
-          <div class="text-center relative z-10">
-            <div class="w-12 h-12 rounded-full bg-[#3978F6] text-white flex items-center justify-center mx-auto mb-4 font-bold text-lg shadow-lg">4</div>
-            <div class="w-10 h-10 rounded-full bg-[#F5F7FB] flex items-center justify-center text-[#3978F6] mb-4">🚨</div>
-            <h4 class="text-lg font-semibold text-navy-deep mb-2">Flagged if urgent</h4>
-            <p class="text-sm text-[#6B7280]">Emergencies prioritised.</p>
-          </div>
-        </AnimatedReveal>
-      </div>
-    </div>
-  </section>
-
-  <!-- What we do not claim -->
-  <section class="section section--light border-t border-[#E5E7EB]/30" id="honesty">
-    <div class="container">
-      <div class="max-w-3xl mx-auto text-center">
-        <span class="badge badge--brand mb-4 inline-block">What we do not claim</span>
-        <h2 class="text-3xl md:text-4.5xl font-semibold tracking-tight leading-tight text-navy-deep mb-6">Honest about capabilities</h2>
-        <div class="grid md:grid-cols-2 gap-6 text-left">
-          <div class="flex items-start gap-4 p-6 rounded-2xl border border-[#E5E7EB] bg-white">
-            <svg class="w-5 h-5 text-[#EF4444] shrink-0 mt-0.5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z" /></svg>
-            <div>
-              <h4 class="font-semibold text-navy-deep mb-1">No appointment booking</h4>
-              <p class="text-sm text-[#6B7280]">The AI receptionist does not book appointments at launch. Scheduling is under development.</p>
-            </div>
-          </div>
-          <div class="flex items-start gap-4 p-6 rounded-2xl border border-[#E5E7EB] bg-white">
-            <svg class="w-5 h-5 text-[#EF4444] shrink-0 mt-0.5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z" /></svg>
-            <div>
-              <h4 class="font-semibold text-navy-deep mb-1">No technician dispatch</h4>
-              <p class="text-sm text-[#6B7280]">The AI flags emergencies but does not dispatch technicians. Your team handles follow-up.</p>
-            </div>
-          </div>
-          <div class="flex items-start gap-4 p-6 rounded-2xl border border-[#E5E7EB] bg-white">
-            <svg class="w-5 h-5 text-[#EF4444] shrink-0 mt-0.5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z" /></svg>
-            <div>
-              <h4 class="font-semibold text-navy-deep mb-1">No third-party integrations</h4>
-              <p class="text-sm text-[#6B7280]">CRM and field-service integrations are not yet available. Enquiries are delivered by notification.</p>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- CTA -->
-  <section class="section" id="cta">
-    <div class="container">
-      <div class="rounded-3xl bg-[#071A38] p-10 md:p-16 text-white overflow-hidden relative">
-        <div class="absolute top-0 right-0 w-[400px] h-[400px] bg-[#3978F6]/10 rounded-full blur-[100px] -mt-20 -mr-20" />
-        <div class="relative max-w-2xl mx-auto text-center">
-          <h2 class="text-3xl md:text-4xl font-semibold tracking-tight leading-tight mb-6">See the AI receptionist in action</h2>
-          <p class="text-[#9CA3AF] text-lg mb-10 leading-relaxed">
-            Request a demo and we'll show you how Uzera AI Receptionist handles calls for your HVAC business.
-          </p>
-          <a href="/contact" class="btn btn--primary px-10 py-4 text-lg inline-block">Request a Demo</a>
+  <section class="pt-24 md:pt-32 pb-16">
+    <div class="container mx-auto">
+      <div class="max-w-3xl mx-auto text-center mb-16">
+        <p class="text-sm text-[#6B7280] uppercase tracking-wider mb-3">Product Campaign</p>
+        <h2 class="text-3xl md:text-4xl lg:text-5xl font-bold text-[#071A38] mb-4">AI Receptionist for HVAC Contractors</h2>
+        <p class="text-lg md:text-xl text-[#6B7280] leading-relaxed">
+          Our first product campaign focused on US HVAC contractors. An AI-powered receptionist that answers incoming calls, collects customer information and helps contractors capture enquiries they would otherwise miss.
+        </p>
+        <div class="mt-6 text-sm text-[#9CA3AF]">
+          <span class="capitalize">Status:</span> Product Demonstration
         </div>
       </div>
     </div>

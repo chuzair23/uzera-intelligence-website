@@ -1,0 +1,92 @@
+---
+const handleSubmit = (e) => {
+  e.preventDefault();
+  const form = e.target;
+  const formData = new FormData(form);
+  const body = [
+    'Name: ' + (formData.get('name') || ''),
+    'Business Email: ' + (formData.get('email') || ''),
+    'Company: ' + (formData.get('company') || ''),
+    'Industry: ' + (formData.get('industry') || ''),
+    'Business Challenge: ' + (formData.get('challenge') || ''),
+    'Additional Information: ' + (formData.get('additional') || ''),
+  ].join('\n');
+  window.location.href = 'mailto:' + 'uzera.intelligence@gmail.com' + '?subject=Free Consultation — Uzera Intelligence&body=' + encodeURIComponent(body);
+};
+
+---
+<section className="pt-24 md:pt-32 pb-16">
+  <div className="container mx-auto">
+    <div className="max-w-2xl mx-auto text-center mb-16">
+      <h2 className="text-4xl md:text-5xl lg:text-5xl font-bold text-[#071A38] mb-6">Book a Free Consultation</h2>
+      <p className="text-lg md:text-xl text-[#6B7280] leading-relaxed mb-8">
+        Tell us about your business challenges and how we can help. We'll respond within 2 business days.
+      </p>
+    </div>
+
+    <div className="bg-[#F5F7FB] rounded-2xl p-8 md:p-12 max-w-2xl mx-auto">
+      <form onSubmit={handleSubmit}>
+        <input type="hidden" name="subject" value="Free Consultation — Uzera Intelligence" />
+
+        <div className="mb-6">
+          <label className="block text-sm font-medium text-[#071A38] mb-2">
+            Full Name
+          </label>
+          <input type="text" name="name" className="w-full rounded-xl border border-[#E5E7EB] px-4 py-3 focus:outline-none focus:ring-2 focus:ring-[#3978F6]" placeholder="Your Name" required />
+        </div>
+
+        <div className="mb-6">
+          <label className="block text-sm font-medium text-[#071A38] mb-2">
+            Business Email
+          </label>
+          <input type="email" name="email" className="w-full rounded-xl border border-[#E5E7EB] px-4 py-3 focus:outline-none focus:ring-2 focus:ring-[#3978F6]" placeholder="you@yourcompany.com" required />
+        </div>
+
+        <div className="mb-6">
+          <label className="block text-sm font-medium text-[#071A38] mb-2">
+            Company Name
+          </label>
+          <input type="text" name="company" className="w-full rounded-xl border border-[#E5E7EB] px-4 py-3 focus:outline-none focus:ring-2 focus:ring-[#3978F6]" placeholder="Your Company" required />
+        </div>
+
+        <div className="mb-6">
+          <label className="block text-sm font-medium text-[#071A38] mb-2">
+            Industry
+          </label>
+          <select name="industry" className="w-full rounded-xl border border-[#E5E7EB] px-4 py-3 focus:outline-none focus:ring-2 focus:ring-[#3978F6]">
+            <option value="" disabled>Select industry</option>
+            <option value="healthcare">Healthcare</option>
+            <option value="finance">Financial Services</option>
+            <option value="legal">Legal &amp; Professional Services</option>
+            <option value="logistics">Logistics &amp; Transportation</option>
+            <option value="hvac">HVAC &amp; Climate Control</option>
+            <option value="other">Other</option>
+          </select>
+        </div>
+
+        <div className="mb-6">
+          <label className="block text-sm font-medium text-[#071A38] mb-2">
+            Business Challenge
+          </label>
+          <textarea name="challenge" rows={4} className="w-full rounded-xl border border-[#E5E7EB] px-4 py-3 focus:outline-none focus:ring-2 focus:ring-[#3978F6]" placeholder="Describe your main operational challenge or goal" required /></textarea>
+        </div>
+
+        <div className="mb-8">
+          <label className="block text-sm font-medium text-[#071A38] mb-2">
+            Additional Information
+          </label>
+          <textarea name="additional" rows={3} className="w-full rounded-xl border border-[#E5E7EB] px-4 py-3 focus:outline-none focus:ring-2 focus:ring-[#3978F6]" placeholder="Any other relevant details" /></textarea>
+        </div>
+
+        <button type="submit" className="btn btn--primary w-full py-4 text-lg font-medium">
+          Submit Consultation Request
+        </button>
+      </form>
+
+      <p className="text-xs text-[#9CA3AF] mt-6">
+        We'll respond within 2 business days. Your information will be used solely to evaluate your request and plan an appropriate technology solution.
+      </p>
+    </div>
+  </div>
+</section>
+---
