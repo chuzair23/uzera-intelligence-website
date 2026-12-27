@@ -1,5 +1,10 @@
 ---
 import BaseLayout from '@/layouts/BaseLayout.astro';
+import ConnectedSystems from '@/components/illustrations/ConnectedSystems.astro';
+import WorkflowSteps from '@/components/illustrations/WorkflowSteps.astro';
+import StackIcons from '@/components/illustrations/StackIcons.astro';
+import PortfolioCards from '@/components/illustrations/PortfolioCards.astro';
+import BrandMarks from '@/components/illustrations/BrandMarks.astro';
 ---
 
 <BaseLayout
@@ -9,263 +14,199 @@ import BaseLayout from '@/layouts/BaseLayout.astro';
   ogImage="/images/og-default.svg"
   navPath="/"
 >
-  <section class="pt-32 md:pt-48 pb-16 relative">
-    <div class="absolute top-0 left-1/2 -translate-x-1/2 w-[800px] h-[500px] bg-[#071A38]/10 rounded-full blur-[120px] pointer-events-none" />
+  <!-- Hero: Editorial composition with connected systems illustration -->
+  <section class="relative pt-32 md:pt-56 pb-24 overflow-hidden">
+    <div class="absolute top-0 left-1/2 -translate-x-1/2 w-[700px] h-[400px] bg-[#071A38]/8 rounded-full blur-[120px] pointer-events-none" />
+    <BrandMarks class="pointer-events-none" />
 
-    <div class="container mx-auto text-center lg:text-left">
-      <div class="max-w-3xl mx-auto">
-        <span class="inline-block text-[text-xs] uppercase tracking-widest text-[#3978F6] mb-4 font-medium">AI Solutions & Technology Implementation Partner</span>
+    <div class="container relative mx-auto px-6 md:px-10 lg:px-14 z-10">
+      <div class="grid lg:grid-cols-2 gap-16 md:gap-20 items-center">
+        <div class="space-y-8 max-w-xl">
+          <span class="inline-block px-4 py-1.5 rounded-full text-[text-xs] font-semibold uppercase tracking-wider text-[#3978F6] border border-[#3978F6]/20 bg-[#3978F6]/5">
+            AI Solutions & Technology Implementation Partner
+          </span>
 
-        <h1 class="text-5xl md:text-6xl lg:text-7xl font-bold text-[#071A38] leading-[1.1] mb-6">
-          Your Business Challenges.<br/>Our Technology Solutions.
-        </h1>
+          <h1 class="text-6xl md:text-7xl font-bold text-[#071A38] leading-[1.05] mb-6 text-balance">
+            Your Business Challenges.<br />
+            <span class="text-[#3978F6]">Our Technology Solutions.</span>
+          </h1>
 
-        <p class="text-lg md:text-xl lg:text-2xl text-[#6B7280] max-w-xl mb-8 leading-relaxed">
-          We help organizations identify operational bottlenecks, inefficiencies, and growth opportunities—then design and implement practical AI, software, and automation solutions that drive real business outcomes.
-        </p>
+          <p class="text-lg md:text-xl text-[#6B7280] leading-relaxed max-w-lg mb-10">
+            We help organizations identify operational bottlenecks, inefficiencies, and growth opportunities—then design and implement practical AI, software, and automation solutions that drive real business outcomes.
+          </p>
 
-        <div class="flex flex-col sm:flex-row gap-4 justify-center">
-          <a href="/contact" class="btn btn--primary px-8 py-4 text-lg font-medium">Book a Free Consultation</a>
-          <a href="/solutions" class="btn btn--outline px-8 py-4 text-lg font-medium">Explore Our Solutions</a>
+          <div class="flex flex-col sm:flex-row gap-5">
+            <a href="/contact" class="btn btn--primary px-10 py-4 text-lg font-medium">Book a Free Consultation</a>
+            <a href="#capabilities" class="btn btn--outline px-10 py-4 text-lg font-medium">Explore Our Solutions</a>
+          </div>
+        </div>
+
+        <div class="relative">
+          <div class="absolute -inset-1 rounded-2xl bg-gradient-brand-subtle blur-[40px]" />
+          <ConnectedSystems class="relative z-10 w-full h-[420px] md:h-[520px]" />
         </div>
       </div>
     </div>
   </section>
 
-  <section class="pt-24 md:pt-32 pb-16">
-    <div class="container mx-auto">
-      <div class="max-w-3xl mx-auto text-center mb-16">
-        <h2 class="text-4xl md:text-5xl lg:text-5xl font-bold text-[#071A38] mb-6">Our Solution Capabilities</h2>
-        <p class="text-lg md:text-xl text-[#6B7280] leading-relaxed max-w-xl mx-auto">
+  <!-- Solution Capabilities: Varied layout, not uniform cards -->
+  <section id="capabilities" class="section--light relative overflow-hidden">
+    <BrandMarks class="top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[800px] h-[400px] pointer-events-none" />
+    <div class="container relative z-10">
+      <div class="max-w-3xl mx-auto text-center mb-20">
+        <h2 class="text-5xl md:text-6xl font-bold text-[#071A38] mb-6 text-balance">Our Solution<span class="text-[#3978F6]"> Capabilities</span></h2>
+        <p class="text-lg md:text-xl text-[#6B7280] leading-relaxed max-w-lg mx-auto">
           We help organizations identify operational bottlenecks and implement practical AI, automation, and software solutions that solve real business problems.
         </p>
       </div>
 
-      <div class="grid md:grid-cols-2 gap-8 mb-16">
-        <div>
-          <h3 class="text-2xl font-semibold text-[#071A38] mb-4">Customer Communication & AI Reception</h3>
-          <p class="text-[#6B7280] leading-relaxed">AI-powered conversational interfaces that handle customer inquiries, capture information, and qualify opportunities across multiple channels.</p>
+      <div class="grid md:grid-cols-12 gap-8 mb-20">
+        <!-- Customer Communication -->
+        <div class="md:col-span-6 lg:col-span-4">
+          <div class="p-10 md:p-12 rounded-2xl border border-[#E5E7EB] bg-white hover:border-[#3978F6]/30 hover:shadow-xl transition-all duration-300">
+            <div class="w-12 h-12 rounded-xl bg-[#3978F6]/10 flex items-center justify-center mb-6">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#3978F6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path></svg>
+            </div>
+            <h3 class="text-2xl font-bold text-[#071A38] mb-4">Customer Communication & AI Reception</h3>
+            <p class="text-[#6B7280] leading-relaxed">AI-powered conversational interfaces that handle customer inquiries, capture information, and qualify opportunities across multiple channels.</p>
+          </div>
         </div>
-        <div>
-          <h3 class="text-2xl font-semibold text-[#071A38] mb-4">Lead Management & Recovery</h3>
-          <p class="text-[#6B7280] leading-relaxed">Automated follow-up systems that recover missed enquiries, reduce response times, and turn cold leads into qualified opportunities.</p>
-        </div>
-      </div>
 
-      <div class="grid md:grid-cols-2 gap-8 mb-16">
-        <div>
-          <h3 class="text-2xl font-semibold text-[#071A38] mb-4">Workflow Automation</h3>
-          <p class="text-[#6B7280] leading-relaxed">Custom process automation that eliminates repetitive tasks, connects disparate systems, and accelerates operational throughput.</p>
+        <!-- Lead Management -->
+        <div class="md:col-span-6 lg:col-span-4">
+          <div class="p-10 md:p-12 rounded-2xl border border-[#E5E7EB] bg-white hover:border-[#3978F6]/30 hover:shadow-xl transition-all duration-300">
+            <div class="w-12 h-12 rounded-xl bg-[#071A38]/10 flex items-center justify-center mb-6">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#071A38" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path><path d="M12 3v1"></path><path d="M12 13v1"></path><path d="M12 23v1"></path></svg>
+            </div>
+            <h3 class="text-2xl font-bold text-[#071A38] mb-4">Lead Management & Recovery</h3>
+            <p class="text-[#6B7280] leading-relaxed">Automated follow-up systems that recover missed enquiries, reduce response times, and turn cold leads into qualified opportunities.</p>
+          </div>
         </div>
-        <div>
-          <h3 class="text-2xl font-semibold text-[#071A38] mb-4">Business Intelligence & Data</h3>
-          <p class="text-[#6B7280] leading-relaxed">Data pipeline design, visualization, and insight generation that transforms raw data into strategic decision-making assets.</p>
-        </div>
-      </div>
 
-      <div>
-        <h3 class="text-2xl font-semibold text-[#071A38] mb-4">Custom AI & Technology Implementation</h3>
-        <p class="text-[#6B7280] leading-relaxed">Bespoke AI integration and software development tailored to your specific operational challenges, technology stack, and business objectives.</p>
+        <!-- Workflow Automation -->
+        <div class="md:col-span-6 lg:col-span-4 order-last">
+          <div class="p-10 md:p-12 rounded-2xl border border-[#E5E7EB] bg-[#F5F7FB] hover:border-[#3978F6]/30 hover:shadow-xl transition-all duration-300">
+            <div class="w-12 h-12 rounded-xl bg-[#3978F6]/10 flex items-center justify-center mb-6">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#3978F6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect><line x1="8" y1="21" x2="16" y2="21"></line><line x1="12" y1="17" x2="12" y2="21"></line></svg>
+            </div>
+            <h3 class="text-2xl font-bold text-[#071A38] mb-4">Workflow Automation</h3>
+            <p class="text-[#6B7280] leading-relaxed">Custom process automation that eliminates repetitive tasks, connects disparate systems, and accelerates operational throughput.</p>
+          </div>
+        </div>
+
+        <!-- Business Intelligence -->
+        <div class="md:col-span-6 lg:col-span-4">
+          <div class="p-10 md:p-12 rounded-2xl border border-[#E5E7EB] bg-white hover:border-[#3978F6]/30 hover:shadow-xl transition-all duration-300">
+            <div class="w-12 h-12 rounded-xl bg-[#071A38]/10 flex items-center justify-center mb-6">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#071A38" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect><line x1="3" y1="9" x2="21" y2="9"></line><line x1="9" y1="21" x2="9" y2="9"></line></svg>
+            </div>
+            <h3 class="text-2xl font-bold text-[#071A38] mb-4">Business Intelligence & Data</h3>
+            <p class="text-[#6B7280] leading-relaxed">Data pipeline design, visualization, and insight generation that transforms raw data into strategic decision-making assets.</p>
+          </div>
+        </div>
+
+        <!-- Custom AI -->
+        <div class="md:col-span-6 lg:col-span-4 order-first">
+          <div class="p-10 md:p-12 rounded-2xl border border-[#E5E7EB] bg-white hover:border-[#3978F6]/30 hover:shadow-xl transition-all duration-300">
+            <div class="w-12 h-12 rounded-xl bg-[#3978F6]/10 flex items-center justify-center mb-6">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#3978F6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L2 7l10 5 10-5-10-5z"></path><path d="M2 17l10 5 10-5"></path><path d="M2 12l10 5 10-5"></path></svg>
+            </div>
+            <h3 class="text-2xl font-bold text-[#071A38] mb-4">Custom AI & Technology Implementation</h3>
+            <p class="text-[#6B7280] leading-relaxed">Bespoke AI integration and software development tailored to your specific operational challenges, technology stack, and business objectives.</p>
+          </div>
+        </div>
       </div>
     </div>
   </section>
 
-  <section class="pt-24 md:pt-32 pb-16 bg-[#F5F7FB]">
-    <div class="container mx-auto">
-      <div class="max-w-3xl mx-auto text-center mb-16">
-        <h2 class="text-4xl md:text-5xl lg:text-5xl font-bold text-[#071A38] mb-6">How We Work</h2>
-        <p class="text-lg md:text-xl text-[#6B7280] leading-relaxed mb-8">
+  <!-- Methodology: Understand → Analyze → Design → Implement → Improve -->
+  <section class="section relative overflow-hidden">
+    <div class="absolute top-0 right-0 w-[600px] h-[300px] bg-[#071A38]/5 rounded-bl-3xl pointer-events-none" />
+    <div class="container relative z-10">
+      <div class="max-w-3xl mx-auto text-center mb-20">
+        <h2 class="text-5xl md:text-6xl font-bold text-[#071A38] mb-6 text-balance">How We<span class="text-[#3978F6]"> Work</span></h2>
+        <p class="text-lg md:text-xl text-[#6B7280] leading-relaxed max-w-lg mx-auto">
           Our consultative implementation methodology ensures solutions are designed around your specific operational challenges, not generic templates.
         </p>
       </div>
 
-      <div class="grid md:grid-cols-5 gap-3">
+      <div class="relative max-w-5xl mx-auto">
+        <WorkflowSteps class="w-full h-[200px] md:h-[300px] mx-auto mb-16" />
+      </div>
+
+      <div class="grid md:grid-cols-2 gap-8">
         <div>
-          <div class="w-12 h-12 rounded-xl bg-[#071A38]/10 flex items-center justify-center mb-4">
-            <div class="text-[text-xs] text-[#3978F6] font-bold uppercase">1</div>
-          </div>
-          <h3 class="font-semibold text-[#071A38]">Understand</h3>
-          <p class="text-[#6B7280] leading-relaxed">We listen. We discover your operational challenges, pain points, and growth objectives through in-depth consultation.</p>
+          <h3 class="text-xl font-bold text-[#071A38] mb-4">Consultation-led, not product-led</h3>
+          <p class="text-[#6B7280] leading-relaxed">A business owner explains a problem. We evaluate opportunities, recommend a suitable solution, and implement what is agreed.</p>
         </div>
         <div>
-          <div class="w-12 h-12 rounded-xl bg-[#071A38]/10 flex items-center justify-center mb-4">
-            <div class="text-[text-xs] text-[#3978F6] font-bold uppercase">2</div>
-          </div>
-          <h3 class="font-semibold text-[#071A38]">Analyze</h3>
-          <p class="text-[#6B7280] leading-relaxed">We assess. We map workflows, identify inefficiencies, and evaluate technology fit for your specific context.</p>
+          <h3 class="text-xl font-bold text-[#071A38] mb-4">Outcome-focused delivery</h3>
+          <p class="text-[#6B7280] leading-relaxed">We measure impact with numbers in hand, not impressions. Every deployment is tracked against a baseline KPI.</p>
         </div>
-        <div>
-          <div class="w-12 h-12 rounded-xl bg-[#071A38]/10 flex items-center justify-center mb-4">
-            <div class="text-[text-xs] text-[#3978F6] font-bold uppercase">3</div>
-          </div>
-          <h3 class="font-semibold text-[#071A38]">Design</h3>
-          <p class="text-[#6B7280] leading-relaxed">We architect. We create bespoke solutions, integrate AI where appropriate, and design implementation pathways.</p>
-        </div>
-        <div>
-          <div class="w-12 h-12 rounded-xl bg-[#071A38]/10 flex items-center justify-center mb-4">
-            <div class="text-[text-xs] text-[#3978F6] font-bold uppercase">4</div>
-          </div>
-          <h3 class="font-semibold text-[#071A38]">Implement</h3>
-          <p class="text-[#6B7280] leading-relaxed">We deploy. We configure, integrate, and transition solutions into your operational environment with minimal disruption.</p>
-        </div>
-        <div>
-          <div class="w-12 h-12 rounded-xl bg-[#071A38]/10 flex items-center justify-center mb-4">
-            <div class="text-[text-xs] text-[#3978F6] font-bold uppercase">5</div>
-          </div>
-          <h3 class="font-semibold text-[#071A38]">Improve</h3>
-          <p class="text-[#6B7280] leading-relaxed">We optimize. We monitor performance, gather feedback, and refine solutions for continuous improvement.</p>
-        </div>
+      </div>
+
+      <div class="mt-20 text-center">
+        <a href="/contact" class="btn btn--primary px-10 py-4 text-lg font-medium">Book a Free Consultation</a>
       </div>
     </div>
   </section>
 
-  <section class="pt-24 md:pt-32 pb-16">
-    <div class="container mx-auto">
-      <div class="max-w-3xl mx-auto text-center mb-16">
-        <h2 class="text-4xl md:text-5xl lg:text-5xl font-bold text-[#071A38] mb-6">Our Portfolio & Demonstrations</h2>
-        <p class="text-lg md:text-xl text-[#6B7280] leading-relaxed max-w-xl mx-auto">
+  <!-- Portfolio & Demonstrations -->
+  <section class="section--light relative overflow-hidden">
+    <BrandMarks class="bottom-0 left-0 w-[500px] h-[300px] pointer-events-none" />
+    <div class="container relative z-10">
+      <div class="max-w-3xl mx-auto text-center mb-20">
+        <h2 class="text-5xl md:text-6xl font-bold text-[#071A38] mb-6 text-balance">Our<span class="text-[#3978F6]"> Portfolio</span></h2>
+        <p class="text-lg md:text-xl text-[#6B7280] leading-relaxed max-w-lg mx-auto">
           We deliver practical AI and technology solutions across client engagements. Each project is scoped to solve specific operational challenges.
         </p>
       </div>
 
-      <div class="grid md:grid-cols-2 gap-8 mb-16">
-        <div>
-          <h3 class="text-xl font-semibold text-[#071A38] mb-3">AI Receptionist for HVAC</h3>
-          <p class="text-[#6B7280] leading-relaxed mb-4">Our first product campaign focused on HVAC contractors. An AI-powered receptionist that answers incoming calls, collects customer information and helps contractors capture enquiries they would otherwise miss.</p>
-          <p class="text-xs text-[#9CA3AF] uppercase tracking-wider">Product Demonstration</p>
-        </div>
-        <div>
-          <h3 class="text-xl font-semibold text-[#071A38] mb-3">Lead Recovery System</h3>
-          <p class="text-[#6B7280] leading-relaxed mb-4">Automated follow-up and recovery system for missed enquiries and delayed customer responses.</p>
-          <p class="text-xs text-[#9CA3AF] uppercase tracking-wider">Prototype Phase</p>
-        </div>
-      </div>
-
       <div class="grid md:grid-cols-2 gap-8">
-        <div>
-          <h3 class="text-xl font-semibold text-[#071A38] mb-3">Custom Workflow Automation</h3>
-          <p class="text-[#6B7280] leading-relaxed mb-4">Bespoke automation solutions designed around specific operational challenges and technology stack.</p>
-          <p class="text-xs text-[#9CA3AF] uppercase tracking-wider">Implementation Project</p>
+        <div class="group relative p-8 rounded-2xl border border-[#E5E7EB] bg-white hover:border-[#3978F6]/30 hover:shadow-xl transition-all duration-300">
+          <PortfolioCards class="absolute top-0 right-0 w-full h-full pointer-events-none opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
+          <div class="relative z-10">
+            <span class="badge--brand">Product Demonstration</span>
+            <h3 class="text-xl font-bold text-[#071A38] mb-3">AI Receptionist for HVAC</h3>
+            <p class="text-[#6B7280] leading-relaxed mb-4">Our first product campaign focused on US HVAC contractors. An AI-powered receptionist that answers incoming calls and captures enquiries.</p>
+            <a href="/ai-receptionist-hvac" class="text-sm font-semibold text-[#3978F6] hover:underline">View demonstration →</a>
+          </div>
         </div>
-        <div>
-          <h3 class="text-xl font-semibold text-[#071A38] mb-3">Data & Business Intelligence</h3>
-          <p class="text-[#6B7280] leading-relaxed">Custom data pipelines, visualization dashboards, and insight generation for strategic decision-making.</p>
-          <p class="text-xs text-[#9CA3AF] uppercase tracking-wider">Consultation & Design Phase</p>
+
+        <div class="group relative p-8 rounded-2xl border border-[#E5E7EB] bg-white hover:border-[#3978F6]/30 hover:shadow-xl transition-all duration-300">
+          <PortfolioCards class="absolute top-0 right-0 w-full h-full pointer-events-none opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
+          <div class="relative z-10">
+            <span class="badge--brand">Prototype Phase</span>
+            <h3 class="text-xl font-bold text-[#071A38] mb-3">Lead Recovery System</h3>
+            <p class="text-[#6B7280] leading-relaxed mb-4">Automated follow-up system for missed enquiries and delayed customer responses.</p>
+            <a href="/ai-lead-recovery" class="text-sm font-semibold text-[#3978F6] hover:underline">View prototype →</a>
+          </div>
+        </div>
+
+        <div class="group relative p-8 rounded-2xl border border-[#E5E7EB] bg-white hover:border-[#3978F6]/30 hover:shadow-xl transition-all duration-300 md:col-span-2">
+          <PortfolioCards class="absolute top-0 right-0 w-full h-full pointer-events-none opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
+          <div class="relative z-10">
+            <span class="badge--brand">Implementation Project</span>
+            <h3 class="text-xl font-bold text-[#071A38] mb-3">Custom Workflow Automation</h3>
+            <p class="text-[#6B7280] leading-relaxed mb-4">Bespoke automation solutions designed around specific operational challenges and technology stack.</p>
+            <a href="/contact" class="text-sm font-semibold text-[#3978F6] hover:underline">Request consultation →</a>
+          </div>
         </div>
       </div>
     </div>
   </section>
 
-  <section class="pt-24 md:pt-32 pb-16">
-    <div class="container mx-auto">
-      <div class="max-w-3xl mx-auto text-center mb-16">
-        <h2 class="text-4xl md:text-5xl lg:text-5xl font-bold text-[#071A38] mb-6">About Uzera Intelligence</h2>
-        <p class="text-lg md:text-xl text-[#6B7280] leading-relaxed mb-8">
-          Uzera Intelligence is an AI solutions and technology implementation organization. We help businesses identify operational challenges and implement practical technology, AI, and automation solutions that deliver real business outcomes.
-        </p>
-      </div>
-
-      <div class="grid md:grid-cols-2 gap-8">
-        <div>
-          <h3 class="text-xl font-semibold text-[#071A38] mb-3">Our Approach</h3>
-          <ul class="list-disc list-inside text-[#6B7280] space-y-2">
-            <li class="text-disc text-[#6B7280]">We listen to understand your business challenges</li>
-            <li class="text-disc text-[#6B7280]">We analyze and identify opportunities</li>
-            <li class="text-disc text-[#6B7280]">We design bespoke technology solutions</li>
-            <li class="text-disc text-[#6B7280]">We implement with minimal disruption</li>
-            <li class="text-disc text-[#6B7280]">We optimize for continuous improvement</li>
-          </ul>
-        </div>
-        <div>
-          <h3 class="text-xl font-semibold text-[#071A38] mb-3">Our Commitment</h3>
-          <ul class="list-disc list-inside text-[#6B7280] space-y-2">
-            <li class="text-disc text-[#6B7280]">No generic AI agency approach</li>
-            <li class="text-disc text-[#6B7280]">Consultation-led, not product-led</li>
-            <li class="text-disc text-[#6B7280]">Outcome-focused delivery</li>
-            <li class="text-disc text-[#6B7280]">Transparent engagement models</li>
-          </ul>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section class="pt-24 md:pt-32 pb-16">
-    <div class="container mx-auto">
-      <div class="max-w-2xl mx-auto text-center mb-16">
-        <h2 class="text-4xl md:text-5xl lg:text-5xl font-bold text-[#071A38] mb-6">Book a Free Consultation</h2>
-        <p class="text-lg md:text-xl text-[#6B7280] leading-relaxed mb-8">
+  <!-- Consultation CTA -->
+  <section class="section section--dark text-white relative overflow-hidden">
+    <BrandMarks class="top-0 left-1/2 -translate-x-1/2 w-[600px] h-[300px] pointer-events-none" />
+    <div class="container relative z-10">
+      <div class="max-w-2xl mx-auto text-center">
+        <h2 class="text-5xl md:text-6xl font-bold mb-6 text-balance">Book a<span class="text-[#3978F6]"> Free Consultation</span></h2>
+        <p class="text-[#9CA3AF] text-lg leading-relaxed mb-10">
           Tell us about your business challenges and how we can help. We'll respond within 2 business days.
         </p>
-      </div>
-
-      <div class="bg-[#F5F7FB] rounded-2xl p-8 md:p-12 max-w-2xl mx-auto">
-        <form onSubmit="handleSubmit(event)">
-          <input type="hidden" name="subject" value="Free Consultation — Uzera Intelligence" />
-
-          <div class="mb-6">
-            <label className="block text-sm font-medium text-[#071A38] mb-2">Full Name</label>
-            <input type="text" name="name" className="w-full rounded-xl border border-[#E5E7EB] px-4 py-3 focus:outline-none focus:ring-2 focus:ring-[#3978F6]" placeholder="Your Name" required />
-          </div>
-
-          <div class="mb-6">
-            <label className="block text-sm font-medium text-[#071A38] mb-2">Business Email</label>
-            <input type="email" name="email" className="w-full rounded-xl border border-[#E5E7EB] px-4 py-3 focus:outline-none focus:ring-2 focus:ring-[#3978F6]" placeholder="you@yourcompany.com" required />
-          </div>
-
-          <div class="mb-6">
-            <label className="block text-sm font-medium text-[#071A38] mb-2">Company Name</label>
-            <input type="text" name="company" className="w-full rounded-xl border border-[#E5E7EB] px-4 py-3 focus:outline-none focus:ring-2 focus:ring-[#3978F6]" placeholder="Your Company" required />
-          </div>
-
-          <div class="mb-6">
-            <label className="block text-sm font-medium text-[#071A38] mb-2">Industry</label>
-            <select name="industry" className="w-full rounded-xl border border-[#E5E7EB] px-4 py-3 focus:outline-none focus:ring-2 focus:ring-[#3978F6]">
-              <option value="" disabled>Select industry</option>
-              <option value="healthcare">Healthcare</option>
-              <option value="finance">Financial Services</option>
-              <option value="legal">Legal & Professional Services</option>
-              <option value="logistics">Logistics & Transportation</option>
-              <option value="hvac">HVAC & Climate Control</option>
-              <option value="other">Other</option>
-            </select>
-          </div>
-
-          <div class="mb-6">
-            <label className="block text-sm font-medium text-[#071A38] mb-2">Business Challenge</label>
-            <textarea name="challenge" rows={4} className="w-full rounded-xl border border-[#E5E7EB] px-4 py-3 focus:outline-none focus:ring-2 focus:ring-[#3978F6]" placeholder="Describe your main operational challenge or goal" required /></textarea>
-          </div>
-
-          <div class="mb-8">
-            <label className="block text-sm font-medium text-[#071A38] mb-2">Additional Information</label>
-            <textarea name="additional" rows={3} className="w-full rounded-xl border border-[#E5E7EB] px-4 py-3 focus:outline-none focus:ring-2 focus:ring-[#3978F6]" placeholder="Any other relevant details" /></textarea>
-          </div>
-
-          <button type="submit" className="btn btn--primary w-full py-4 text-lg font-medium">
-            Submit Consultation Request
-          </button>
-        </form>
-
-        <p className="text-xs text-[#9CA3AF] mt-6">
-          We'll respond within 2 business days. Your information will be used solely to evaluate your request and plan an appropriate technology solution.
-        </p>
+        <a href="/contact" class="btn btn--outline px-10 py-4 text-lg font-medium border-[#3978F6] text-[#3978F6] hover:bg-[#3978F6] hover:text-white">Book a Free Consultation</a>
       </div>
     </div>
   </section>
-
-  <script>
-  const handleSubmit = (e) => {
-    e.preventDefault();
-    const form = e.target;
-    const formData = new FormData(form);
-    const body = [
-      'Name: ' + (formData.get('name') || ''),
-      'Business Email: ' + (formData.get('email') || ''),
-      'Company: ' + (formData.get('company') || ''),
-      'Industry: ' + (formData.get('industry') || ''),
-      'Business Challenge: ' + (formData.get('challenge') || ''),
-      'Additional Information: ' + (formData.get('additional') || ''),
-    ].join('\n');
-    window.location.href = 'mailto:' + 'uzera.intelligence@gmail.com' + '?subject=Free Consultation — Uzera Intelligence&body=' + encodeURIComponent(body);
-  };
-  </script>
 </BaseLayout>
