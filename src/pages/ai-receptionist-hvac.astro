@@ -1,7 +1,5 @@
 ---
 import BaseLayout from '@/layouts/BaseLayout.astro';
-import Header from '@/components/Header.astro';
-import Footer from '@/components/Footer.astro';
 import SectionHeading from '@/components/SectionHeading.astro';
 import { AnimatedReveal } from '@/components/AnimatedReveal.tsx';
 import ReceptionistHero from '@/components/ReceptionistHero.tsx';
@@ -12,9 +10,9 @@ import { Phone } from 'lucide-react';
   title="AI Receptionist for HVAC Companies"
   description="AI receptionist for HVAC companies — AI phone answering service for HVAC contractors. After-hours call answering, customer information collection, HVAC problem identification, emergency classification and enquiry notifications. Request a demo."
   canonical="/ai-receptionist-hvac"
-  ogImage="/images/og-receptionist.jpg"
+  ogImage="/images/og-default.svg"
+  navPath="/ai-receptionist-hvac"
 >
-  <Header />
   <ReceptionistHero client:load />
 
   <!-- Missed calls problem -->
@@ -204,6 +202,4 @@ import { Phone } from 'lucide-react';
       </div>
     </div>
   </section>
-
-  <Footer />
 </BaseLayout>

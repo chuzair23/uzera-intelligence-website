@@ -1,7 +1,5 @@
 ---
 import BaseLayout from '@/layouts/BaseLayout.astro';
-import Header from '@/components/Header.astro';
-import Footer from '@/components/Footer.astro';
 import SectionHeading from '@/components/SectionHeading.astro';
 import { AnimatedReveal } from '@/components/AnimatedReveal.tsx';
 ---
@@ -10,10 +8,9 @@ import { AnimatedReveal } from '@/components/AnimatedReveal.tsx';
   title="How It Works — Uzera Intelligence"
   description="The customer journey with Uzera Intelligence — from first call to customer on your calendar. AI receptionist and AI lead recovery for HVAC contractors."
   canonical="/how-it-works"
-  ogImage="/images/og-how-it-works.jpg"
+  ogImage="/images/og-default.svg"
+  navPath="/how-it-works"
 >
-  <Header />
-
   <!-- Hero -->
   <section class="relative pt-32 pb-24 md:pt-48 md:pb-32 overflow-hidden">
     <div class="absolute inset-0 -z-10">
@@ -22,9 +19,9 @@ import { AnimatedReveal } from '@/components/AnimatedReveal.tsx';
     <div class="container relative">
       <div class="text-center max-w-3xl mx-auto">
         <span class="badge badge--brand inline-block mb-4 block">How it works</span>
-        <h2 class="text-4xl md:text-6xl font-semibold tracking-tight leading-tight text-navy-deep text-balance mb-6">
+        <h1 class="text-4xl md:text-6xl font-semibold tracking-tight leading-tight text-navy-deep text-balance mb-6">
           From first ring to customer on your calendar.
-        </h2>
+        </h1>
         <p class="text-lg md:text-xl text-[#6B7280] leading-relaxed mb-10">
           A clear, four-step journey for every customer enquiry that comes through Uzera Intelligence.
         </p>
@@ -92,7 +89,11 @@ import { AnimatedReveal } from '@/components/AnimatedReveal.tsx';
   <!-- Call flow visual -->
   <section class="section section--light" id="call-flow">
     <div class="container">
-      <SectionHeading title="The call, step by step" subtitle="What happens inside each conversation" />
+      <SectionHeading title="The call, step by step" subtitle="Demonstration of a sample conversation" />
+
+      <p class="text-sm text-[#6B7280] mb-6 max-w-lg">
+        The conversation below is a product demonstration showing how the AI receptionist would handle a sample HVAC call. It is not a live or recorded call.
+      </p>
 
       <div class="relative rounded-3xl border border-[#E5E7EB] bg-white shadow-sm overflow-hidden">
         <div class="bg-[#071A38] px-5 py-3 flex items-center gap-2 border-b border-[#E5E7EB]/30">
@@ -101,7 +102,7 @@ import { AnimatedReveal } from '@/components/AnimatedReveal.tsx';
             <div class="h-2 w-2 rounded-full bg-[#10B981] animate-pulse" style="animation-delay: 0.2s" />
             <div class="h-2 w-2 rounded-full bg-[#10B981] animate-pulse" style="animation-delay: 0.4s" />
           </div>
-          <span class="text-xs font-medium text-[#E5E7EB] tracking-widest">Uzera AI Receptionist — Call Flow</span>
+          <span class="text-xs font-medium text-[#E5E7EB] tracking-widest">Uzera AI Receptionist — Demo</span>
         </div>
         <div class="p-6 h-96 overflow-y-auto space-y-4">
           <div class="flex gap-3">
@@ -201,6 +202,4 @@ import { AnimatedReveal } from '@/components/AnimatedReveal.tsx';
       </div>
     </div>
   </section>
-
-  <Footer />
 </BaseLayout>

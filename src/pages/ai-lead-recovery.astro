@@ -1,20 +1,17 @@
 ---
 import BaseLayout from '@/layouts/BaseLayout.astro';
-import Header from '@/components/Header.astro';
-import Footer from '@/components/Footer.astro';
 import SectionHeading from '@/components/SectionHeading.astro';
 import { AnimatedReveal } from '@/components/AnimatedReveal.tsx';
-import { Phone, Clock, Mail } from 'lucide-react';
+import { Mail } from 'lucide-react';
 ---
 
 <BaseLayout
   title="AI Lead Recovery"
   description="AI Lead Recovery helps service businesses identify and recover missed customer enquiries, delayed responses and lost opportunities. Request a demo."
   canonical="/ai-lead-recovery"
-  ogImage="/images/og-lead-recovery.jpg"
+  ogImage="/images/og-default.svg"
+  navPath="/ai-lead-recovery"
 >
-  <Header />
-
   <!-- Hero -->
   <section class="relative pt-32 pb-24 md:pt-48 md:pb-32 overflow-hidden">
     <div class="absolute inset-0 -z-10">
@@ -45,7 +42,7 @@ import { Phone, Clock, Mail } from 'lucide-react';
                 <div class="h-2 w-2 rounded-full bg-[#3978F6] animate-pulse" style="animation-delay: 0.2s" />
                 <div class="h-2 w-2 rounded-full bg-[#3978F6] animate-pulse" style="animation-delay: 0.4s" />
               </div>
-              <span class="text-xs font-medium text-[#E5E7EB] tracking-widest">Lead Recovery Dashboard</span>
+              <span class="text-xs font-medium text-[#E5E7EB] tracking-widest">Lead Recovery Dashboard (demonstration)</span>
             </div>
             <div class="p-6 h-80 overflow-y-auto space-y-4">
               <div class="flex gap-3 items-start">
@@ -110,14 +107,14 @@ import { Phone, Clock, Mail } from 'lucide-react';
             </li>
           </ul>
         </div>
-        <div className="relative">
-          <div className="absolute inset-0 bg-[#071A38]/30 rounded-2xl blur-[40px]" />
-          <div className="relative rounded-2xl border border-[#071A38]/10 bg-white/90 backdrop-blur-sm p-8">
-            <div className="flex items-center gap-3 mb-6">
-              <Clock className="w-6 h-6 text-[#EF4444]" />
-              <span className="text-lg font-semibold text-navy-deep">Speed matters</span>
+        <div class="relative">
+          <div class="absolute inset-0 bg-[#071A38]/30 rounded-2xl blur-[40px]" />
+          <div class="relative rounded-2xl border border-[#071A38]/10 bg-white/90 backdrop-blur-sm p-8">
+            <div class="flex items-center gap-3 mb-6">
+              <svg class="w-6 h-6 text-[#EF4444]" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" /></svg>
+              <span class="text-lg font-semibold text-navy-deep">Speed matters</span>
             </div>
-            <p className="text-[#6B7280] leading-relaxed">The business that replies first usually wins the job. Fast follow-up turns enquiries into booked work.</p>
+            <p class="text-[#6B7280] leading-relaxed">The business that replies first usually wins the job. Fast follow-up turns enquiries into booked work.</p>
           </div>
         </div>
       </div>
@@ -193,6 +190,4 @@ import { Phone, Clock, Mail } from 'lucide-react';
       </div>
     </div>
   </section>
-
-  <Footer />
 </BaseLayout>

@@ -24,7 +24,7 @@ export function Hero() {
                 <span className="animate-pulse absolute inline-flex h-full w-full rounded-full bg-[#3978F6] opacity-75"></span>
                 <span className="relative inline-flex rounded-full h-2 w-2 bg-[#3978F6]"></span>
               </span>
-              AI Receptionist now live for HVAC contractors
+              Product demonstration — AI Receptionist for HVAC
             </div>
 
             <motion.h1

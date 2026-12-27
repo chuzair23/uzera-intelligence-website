@@ -1,18 +1,16 @@
 ---
 import BaseLayout from '@/layouts/BaseLayout.astro';
-import Header from '@/components/Header.astro';
-import Footer from '@/components/Footer.astro';
 import SectionHeading from '@/components/SectionHeading.astro';
+import { CONTACT_EMAIL } from '@/config/site';
 ---
 
 <BaseLayout
   title="Contact Uzera Intelligence — Request a Demo"
   description="Request a demo or contact Uzera Intelligence. AI receptionist and AI lead recovery for HVAC contractors."
   canonical="/contact"
-  ogImage="/images/og-contact.jpg"
+  ogImage="/images/og-default.svg"
+  navPath="/contact"
 >
-  <Header />
-
   <!-- Hero -->
   <section class="relative pt-32 pb-24 md:pt-48 md:pb-32 overflow-hidden">
     <div class="absolute inset-0 -z-10">
@@ -21,9 +19,9 @@ import SectionHeading from '@/components/SectionHeading.astro';
     <div class="container relative">
       <div class="text-center max-w-3xl mx-auto">
         <span class="badge badge--brand inline-block mb-4 block">Get in touch</span>
-        <h2 class="text-4xl md:text-6xl font-semibold tracking-tight leading-tight text-navy-deep text-balance mb-6">
+        <h1 class="text-4xl md:text-6xl font-semibold tracking-tight leading-tight text-navy-deep text-balance mb-6">
           Request a demo.
-        </h2>
+        </h1>
         <p class="text-lg md:text-xl text-[#6B7280] leading-relaxed mb-10">
           See how Uzera AI Receptionist and AI Lead Recovery work for your HVAC business.
         </p>
@@ -59,7 +57,7 @@ import SectionHeading from '@/components/SectionHeading.astro';
           >
             <input type="hidden" name="subject" value="Demo request — Uzera Intelligence" />
             <div>
-              <label class="label">Full name</label>
+              <label class="label" for="name">Full name</label>
               <input
                 type="text"
                 name="name"
@@ -70,7 +68,7 @@ import SectionHeading from '@/components/SectionHeading.astro';
               />
             </div>
             <div>
-              <label class="label">Business name</label>
+              <label class="label" for="business">Business name</label>
               <input
                 type="text"
                 name="business"
@@ -81,7 +79,7 @@ import SectionHeading from '@/components/SectionHeading.astro';
               />
             </div>
             <div>
-              <label class="label">Business email</label>
+              <label class="label" for="email">Business email</label>
               <input
                 type="email"
                 name="email"
@@ -92,7 +90,7 @@ import SectionHeading from '@/components/SectionHeading.astro';
               />
             </div>
             <div>
-              <label class="label">Phone number (optional)</label>
+              <label class="label" for="phone">Phone number (optional)</label>
               <input
                 type="tel"
                 name="phone"
@@ -102,7 +100,7 @@ import SectionHeading from '@/components/SectionHeading.astro';
               />
             </div>
             <div>
-              <label class="label">Industry</label>
+              <label class="label" for="industry">Industry</label>
               <select name="industry" id="industry" class="input">
                 <option value="HVAC">HVAC</option>
                 <option value="Plumbing">Plumbing</option>
@@ -111,7 +109,7 @@ import SectionHeading from '@/components/SectionHeading.astro';
               </select>
             </div>
             <div>
-              <label class="label">Message</label>
+              <label class="label" for="message">Message</label>
               <textarea
                 name="message"
                 id="message"
@@ -141,9 +139,12 @@ import SectionHeading from '@/components/SectionHeading.astro';
         <div class="relative max-w-2xl mx-auto text-center">
           <h2 class="text-3xl md:text-4xl font-semibold tracking-tight leading-tight mb-6">Prefer to email directly?</h2>
           <p class="text-[#9CA3AF] text-lg mb-8 leading-relaxed">
-            Reach us at hello@uzera.ai. We respond to every message.
+            Reach us at {CONTACT_EMAIL}. We respond to every message.
           </p>
-          <a href="mailto:hello@uzera.ai?subject=Demo request" class="btn btn--outline px-10 py-4 text-lg inline-block border-white text-white hover:bg-white hover:text-[#071A38]">
+          <a
+            href={`mailto:${CONTACT_EMAIL}?subject=Demo request`}
+            class="btn btn--outline px-10 py-4 text-lg inline-block border-white text-white hover:bg-white hover:text-[#071A38]"
+          >
             Send an email
           </a>
         </div>
@@ -151,9 +152,8 @@ import SectionHeading from '@/components/SectionHeading.astro';
     </div>
   </section>
 
-  <Footer />
-
   <script>
+    const contactEmail = '{CONTACT_EMAIL}';
     const form = document.getElementById('demo-form');
     if (form) {
       form.addEventListener('submit', (event) => {
@@ -176,7 +176,7 @@ import SectionHeading from '@/components/SectionHeading.astro';
           fields.message || '',
         ].join('\n');
         const subject = encodeURIComponent('Demo request — Uzera Intelligence');
-        const mailto = `mailto:hello@uzera.ai?subject=${subject}&body=${encodeURIComponent(body)}`;
+        const mailto = `mailto:${contactEmail}?subject=${subject}&body=${encodeURIComponent(body)}`;
         window.location.href = mailto;
       });
     }

@@ -1,7 +1,5 @@
 ---
 import BaseLayout from '@/layouts/BaseLayout.astro';
-import Header from '@/components/Header.astro';
-import Footer from '@/components/Footer.astro';
 import SectionHeading from '@/components/SectionHeading.astro';
 import { Hero } from '@/components/Hero.tsx';
 import ProblemSection from '@/components/sections/Problems.astro';
@@ -18,8 +16,8 @@ import CTASection from '@/components/sections/CTA.astro';
   description="Practical AI solutions that help service businesses answer customers, capture enquiries and operate more efficiently. AI receptionist and AI lead recovery for HVAC contractors."
   canonical="/"
   ogImage="/images/og-default.svg"
+  navPath="/"
 >
-  <Header />
   <Hero client:load />
   <ProblemSection />
   <SolutionSection />
@@ -27,7 +25,6 @@ import CTASection from '@/components/sections/CTA.astro';
   <WhySection />
   <IndustriesSection />
   <FAQSection />
-  <CTASection />
   <script type="application/ld+json">
     {
       "@context": "https://schema.org",
@@ -68,5 +65,5 @@ import CTASection from '@/components/sections/CTA.astro';
       ]
     }
   </script>
-  <Footer />
+  <CTASection />
 </BaseLayout>

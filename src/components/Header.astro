@@ -1,5 +1,8 @@
 ---
 import Logo from './Logo.astro';
+
+const { currentPath = '/' } = Astro.props;
+const isActive = (path: string) => currentPath === path ? 'text-[#3978F6]' : 'text-navy-deep hover:text-[#3978F6] transition-colors';
 ---
 
 <header class="fixed top-0 left-0 right-0 z-50" id="site-header">
@@ -10,11 +13,11 @@ import Logo from './Logo.astro';
       </a>
 
       <nav class="hidden md:flex items-center gap-8 md:gap-10 font-medium text-navy-deep">
-        <a href="/" class="nav-link text-navy-deep hover:text-[#3978F6] transition-colors">Home</a>
-        <a href="/ai-receptionist-hvac" class="nav-link text-[#3978F6]">AI Receptionist</a>
-        <a href="/ai-lead-recovery" class="nav-link text-navy-deep hover:text-[#3978F6] transition-colors">AI Lead Recovery</a>
-        <a href="/how-it-works" class="nav-link text-navy-deep hover:text-[#3978F6] transition-colors">How It Works</a>
-        <a href="/about" class="nav-link text-navy-deep hover:text-[#3978F6] transition-colors">About</a>
+        <a href="/" class={`nav-link ${isActive('/')}`}>Home</a>
+        <a href="/ai-receptionist-hvac" class={`nav-link ${isActive('/ai-receptionist-hvac')}`}>AI Receptionist</a>
+        <a href="/ai-lead-recovery" class={`nav-link ${isActive('/ai-lead-recovery')}`}>AI Lead Recovery</a>
+        <a href="/how-it-works" class={`nav-link ${isActive('/how-it-works')}`}>How It Works</a>
+        <a href="/about" class={`nav-link ${isActive('/about')}`}>About</a>
         <a href="/contact" class="nav-link btn btn--primary text-sm px-5 py-2.5">Request a Demo</a>
       </nav>
 

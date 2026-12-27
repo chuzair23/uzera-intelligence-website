@@ -50,7 +50,7 @@ export function ReceptionistHero() {
                   <div className="h-2 w-2 rounded-full bg-[#10B981] animate-pulse" style={{ animationDelay: '0.2s' }} />
                   <div className="h-2 w-2 rounded-full bg-[#10B981] animate-pulse" style={{ animationDelay: '0.4s' }} />
                 </div>
-                <span className="text-xs font-medium text-[#E5E7EB] tracking-widest">Uzera AI Receptionist — Live Call</span>
+                <span className="text-xs font-medium text-[#E5E7EB] tracking-widest">Uzera AI Receptionist — Demo</span>
               </div>
               <div className="p-6 h-80 overflow-y-auto space-y-4">
                 <div className="flex gap-3">
@@ -96,7 +96,7 @@ export function ReceptionistHero() {
             </motion.div>
             <div className="absolute -bottom-10 left-1/2 -translate-x-1/2 flex items-center gap-3 px-4 py-2 rounded-full bg-white border border-[#E5E7EB] shadow-lg">
               <Phone className="w-5 h-5 text-[#3978F6]" />
-              <span className="text-sm font-medium text-navy-deep">24/7 AI call answering</span>
+              <span className="text-sm font-medium text-navy-deep">Product demo visual</span>
             </div>
           </div>
         </div>

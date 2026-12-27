@@ -1,7 +1,5 @@
 ---
 import BaseLayout from '@/layouts/BaseLayout.astro';
-import Header from '@/components/Header.astro';
-import Footer from '@/components/Footer.astro';
 import SectionHeading from '@/components/SectionHeading.astro';
 import { AnimatedReveal } from '@/components/AnimatedReveal.tsx';
 ---
@@ -10,10 +8,9 @@ import { AnimatedReveal } from '@/components/AnimatedReveal.tsx';
   title="About Uzera Intelligence"
   description="About Uzera Intelligence — a technology solutions company providing practical AI solutions for service businesses. AI receptionist and AI lead recovery for HVAC contractors."
   canonical="/about"
-  ogImage="/images/og-about.jpg"
+  ogImage="/images/og-default.svg"
+  navPath="/about"
 >
-  <Header />
-
   <!-- Hero -->
   <section class="relative pt-32 pb-24 md:pt-48 md:pb-32 overflow-hidden">
     <div class="absolute inset-0 -z-10">
@@ -22,9 +19,9 @@ import { AnimatedReveal } from '@/components/AnimatedReveal.tsx';
     <div class="container relative">
       <div class="text-center max-w-3xl mx-auto">
         <span class="badge badge--brand inline-block mb-4 block">About</span>
-        <h2 class="text-4xl md:text-6xl font-semibold tracking-tight leading-tight text-navy-deep text-balance mb-6">
+        <h1 class="text-4xl md:text-6xl font-semibold tracking-tight leading-tight text-navy-deep text-balance mb-6">
           Practical AI. Real business outcomes.
-        </h2>
+        </h1>
         <p class="text-lg md:text-xl text-[#6B7280] leading-relaxed mb-10">
           Uzera Intelligence helps service businesses capture customer opportunities, improve communication and automate repetitive operations using practical AI.
         </p>
@@ -63,9 +60,9 @@ import { AnimatedReveal } from '@/components/AnimatedReveal.tsx';
         <div class="relative">
           <div class="absolute inset-0 bg-[#071A38]/10 rounded-2xl blur-[40px]" />
           <div class="relative rounded-2xl border border-[#071A38]/10 bg-white p-10 shadow-sm">
-            <h3 class="text-xl font-semibold text-navy-deep mb-4">Uzera AI Receptionist</h3>
+            <h3 class="text-xl font-semibold text-navy-deep mb-4">Uzera AI Receptionist (product preview)</h3>
             <p class="text-[#6B7280] leading-relaxed mb-6">
-              Answers calls 24/7, collects customer details, identifies the HVAC problem, flags emergencies and notifies your team.
+              Designed to answer calls 24/7, collect customer details, identify the HVAC problem, flag emergencies and notify your team.
             </p>
             <a href="/ai-receptionist-hvac" class="link inline-flex items-center gap-2">Learn more <span>→</span></a>
           </div>
@@ -123,6 +120,4 @@ import { AnimatedReveal } from '@/components/AnimatedReveal.tsx';
       </div>
     </div>
   </section>
-
-  <Footer />
 </BaseLayout>
