@@ -8,17 +8,17 @@ const isActive = (path: string) => currentPath === path ? 'text-[#3978F6]' : 'te
 <header class="fixed top-0 left-0 right-0 z-50" id="site-header">
   <div class="container relative mx-auto px-6 md:px-10 lg:px-14">
     <div class="flex items-center justify-between h-20 md:h-24 relative z-10">
-      <a href="/" class="flex items-center gap-2.5 text-navy-deep" aria-label="Uzera Intelligence homepage">
-        <Logo size="large" />
+      <a href="/" class="flex items-center gap-3 text-navy-deep" aria-label="Uzera Intelligence homepage">
+        <Logo size="large" wordmark />
       </a>
 
-      <nav class="hidden md:flex items-center gap-8 md:gap-10 font-medium text-navy-deep">
-        <a href="/" class={`nav-link ${isActive('/')}`}>Home</a>
-        <a href="/ai-receptionist-hvac" class={`nav-link ${isActive('/ai-receptionist-hvac')}`}>AI Receptionist</a>
-        <a href="/ai-lead-recovery" class={`nav-link ${isActive('/ai-lead-recovery')}`}>AI Lead Recovery</a>
-        <a href="/how-it-works" class={`nav-link ${isActive('/how-it-works')}`}>How It Works</a>
-        <a href="/about" class={`nav-link ${isActive('/about')}`}>About</a>
-        <a href="/contact" class="nav-link btn btn--primary text-sm px-5 py-2.5">Book a Free Consultation</a>
+      <nav class="hidden md:flex items-center gap-6 md:gap-8 font-medium text-navy-deep">
+        <a href="/" class={`nav-link--premium ${isActive('/')}`}>Home</a>
+        <a href="/ai-receptionist-hvac" class={`nav-link--premium ${isActive('/ai-receptionist-hvac')}`}>AI Receptionist</a>
+        <a href="/ai-lead-recovery" class={`nav-link--premium ${isActive('/ai-lead-recovery')}`}>AI Lead Recovery</a>
+        <a href="/how-it-works" class={`nav-link--premium ${isActive('/how-it-works')}`}>How It Works</a>
+        <a href="/about" class={`nav-link--premium ${isActive('/about')}`}>About</a>
+        <a href="/contact" class="nav-link btn btn--primary text-sm px-6 py-3">Book a Free Consultation</a>
       </nav>
 
       <button
@@ -40,13 +40,15 @@ const isActive = (path: string) => currentPath === path ? 'text-[#3978F6]' : 'te
         </svg>
       </button>
     </div>
+
+    <div class="brand-shape -top-[60px] -right-1/4 w-[600px] h-[300px] bg-gradient-brand-subtle rounded-full pointer-events-none" />
   </div>
 
   <div
     id="mobile-menu"
     class="md:hidden bg-white border-t border-[#E5E7EB] hidden overflow-hidden transition-all duration-300 ease-in-out"
   >
-    <div class="container py-6 md:px-10 lg:px-14 space-y-4">
+    <div class="container py-8 md:px-10 lg:px-14 space-y-4">
       <a href="/" class="block px-4 py-3 rounded-xl text-navy-deep hover:bg-[#F5F7FB] transition-colors">Home</a>
       <a href="/ai-receptionist-hvac" class="block px-4 py-3 rounded-xl text-[#3978F6] font-medium hover:bg-[#F5F7FB] transition-colors">AI Receptionist for HVAC</a>
       <a href="/ai-lead-recovery" class="block px-4 py-3 rounded-xl text-navy-deep hover:bg-[#F5F7FB] transition-colors">AI Lead Recovery</a>
